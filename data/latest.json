@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30 00:48",
- "generatedDate": "2026-11-30",
+ "generatedAt": "2026-12-01 01:12",
+ "generatedDate": "2026-12-01",
  "douyin": null,
  "amazon": {
-  "date": "2026-11-30",
-  "fetchedAt": "2026-11-30 00:48",
+  "date": "2026-12-01",
+  "fetchedAt": "2026-12-01 01:12",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,7 +19,7 @@
       "asin": "B09B2SBHQK",
       "price": 54.99,
       "rating": 4.2,
-      "reviews": 74568
+      "reviews": 74597
      },
      {
       "rank": 2,
@@ -27,7 +27,7 @@
       "asin": "B0DC8ZMR1P",
       "price": 99.99,
       "rating": 4.2,
-      "reviews": 9637
+      "reviews": 9661
      },
      {
       "rank": 3,
@@ -35,31 +35,31 @@
       "asin": "B00MW8G62E",
       "price": 16.3,
       "rating": 4.4,
-      "reviews": 220890
+      "reviews": 220896
      },
      {
       "rank": 4,
-      "title": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 ",
-      "asin": "B01LNB6SA0",
-      "price": 11.23,
-      "rating": 4.8,
-      "reviews": 74304
-     },
-     {
-      "rank": 5,
-      "title": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Purée Cat Treat with Green T",
-      "asin": "B07D323MFZ",
-      "price": 32.96,
-      "rating": 4.9,
-      "reviews": 14093
-     },
-     {
-      "rank": 6,
       "title": "Earth Rated Dog Poop Bags on Refill Rolls, 270 Bags, Lavender | Guaranteed Leak ",
       "asin": "B00BSYR7K8",
       "price": 12.74,
       "rating": 4.8,
-      "reviews": 249342
+      "reviews": 249356
+     },
+     {
+      "rank": 5,
+      "title": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 ",
+      "asin": "B01LNB6SA0",
+      "price": 11.23,
+      "rating": 4.8,
+      "reviews": 74312
+     },
+     {
+      "rank": 6,
+      "title": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Purée Cat Treat with Green T",
+      "asin": "B07D323MFZ",
+      "price": 32.96,
+      "rating": 4.9,
+      "reviews": 14096
      },
      {
       "rank": 7,
@@ -67,18 +67,10 @@
       "asin": "B00JN9IWNG",
       "price": 28.06,
       "rating": 4.7,
-      "reviews": 55997
+      "reviews": 55998
      },
      {
       "rank": 8,
-      "title": "Dr. Elsey's Ultra UnScented Clumping Clay Cat Litter 40 lb. Bag",
-      "asin": "B0009X29WK",
-      "price": 22.99,
-      "rating": 4.3,
-      "reviews": 98074
-     },
-     {
-      "rank": 9,
       "title": "Pedigree Dentastix Large Breed Dental Dog Treats, Variety, 51 Count | Original C",
       "asin": "B00CU2CMOI",
       "price": 17.98,
@@ -86,36 +78,44 @@
       "reviews": 22545
      },
      {
-      "rank": 10,
+      "rank": 9,
       "title": "Amazon Basics Dog Poop Leak Proof Bags with Dispenser and Leash Clip, Unscented,",
       "asin": "B00NABTC8M",
       "price": 7.83,
       "rating": 4.8,
-      "reviews": 246983
+      "reviews": 247034
      },
      {
-      "rank": 11,
+      "rank": 10,
       "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-recomm",
       "asin": "B07S2TDDCK",
       "price": 14.97,
       "rating": 4.8,
-      "reviews": 23007
+      "reviews": 23012
      },
      {
-      "rank": 12,
+      "rank": 11,
       "title": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness",
       "asin": "B000VDR8LA",
       "price": 11.16,
       "rating": 4.6,
-      "reviews": 92596
+      "reviews": 92603
      },
      {
-      "rank": 13,
+      "rank": 12,
       "title": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odo",
       "asin": "B089LLHMQL",
       "price": 14.39,
       "rating": 4.6,
-      "reviews": 42391
+      "reviews": 42403
+     },
+     {
+      "rank": 13,
+      "title": "Earth Rated Dog Wipes for Paws & Butt, Deodorizing, Unscented, 100ct | Hypoaller",
+      "asin": "B07NHL31CC",
+      "price": 9.99,
+      "rating": 4.6,
+      "reviews": 72450
      },
      {
       "rank": 14,
@@ -123,15 +123,15 @@
       "asin": "B003P9XG9K",
       "price": 3.79,
       "rating": 4.7,
-      "reviews": 5823
+      "reviews": 5826
      },
      {
       "rank": 15,
-      "title": "Earth Rated Dog Wipes for Paws & Butt, Deodorizing, Unscented, 100ct | Hypoaller",
-      "asin": "B07NHL31CC",
-      "price": 9.99,
-      "rating": 4.6,
-      "reviews": 72426
+      "title": "Dr. Elsey's Ultra UnScented Clumping Clay Cat Litter 40 lb. Bag",
+      "asin": "B0009X29WK",
+      "price": 22.99,
+      "rating": 4.3,
+      "reviews": 98083
      },
      {
       "rank": 16,
@@ -139,7 +139,7 @@
       "asin": "B0009YWKUA",
       "price": 54.38,
       "rating": 4.7,
-      "reviews": 29969
+      "reviews": 29970
      },
      {
       "rank": 17,
@@ -147,10 +147,18 @@
       "asin": "B0018CLXTG",
       "price": 14.98,
       "rating": 4.8,
-      "reviews": 84043
+      "reviews": 84055
      },
      {
       "rank": 18,
+      "title": "Ring Indoor Cam 2K (newest model), Home and business security, White",
+      "asin": "B0DXM9Y8J1",
+      "price": 24.99,
+      "rating": 4.6,
+      "reviews": 4727
+     },
+     {
+      "rank": 19,
       "title": "Blue Buffalo Bits Salmon Training Treats, 4 oz | Real Salmon First, DHA for Cogn",
       "asin": "B00PZ0I020",
       "price": 3.49,
@@ -158,20 +166,12 @@
       "reviews": 5400
      },
      {
-      "rank": 19,
-      "title": "Sheba Perfect Portions Cuts Wet Cat Food, Multipack, 2.6 oz, 24 ct | Chicken, Sa",
-      "asin": "B072DTFZHL",
-      "price": 27.96,
-      "rating": 4.7,
-      "reviews": 21297
-     },
-     {
       "rank": 20,
-      "title": "Ring Indoor Cam 2K (newest model), Home and business security, White",
-      "asin": "B0DXM9Y8J1",
-      "price": 24.99,
-      "rating": 4.6,
-      "reviews": 4717
+      "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | For",
+      "asin": "B001650NNW",
+      "price": 30.99,
+      "rating": 4.7,
+      "reviews": 50377
      }
     ]
    },
@@ -181,11 +181,11 @@
     "items": [
      {
       "rank": 1,
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-",
-      "asin": "B0H4X1SBC7",
-      "price": 26.99,
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall ",
+      "asin": "B0CQVWW5QK",
+      "price": 43.98,
       "rating": 4.6,
-      "reviews": 21636
+      "reviews": 21653
      },
      {
       "rank": 2,
@@ -193,7 +193,7 @@
       "asin": "B0CJZW65R3",
       "price": 22.5,
       "rating": 4.7,
-      "reviews": 208346
+      "reviews": 208397
      },
      {
       "rank": 3,
@@ -201,15 +201,15 @@
       "asin": "B085DV8T75",
       "price": 22.79,
       "rating": 4.6,
-      "reviews": 154628
+      "reviews": 154757
      },
      {
       "rank": 4,
       "title": "bella Fits-Anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
       "asin": "B0CYJBB2JQ",
-      "price": 14.99,
+      "price": 19.99,
       "rating": 4.2,
-      "reviews": 23438
+      "reviews": 23480
      },
      {
       "rank": 5,
@@ -217,7 +217,7 @@
       "asin": "B08J8GZXKZ",
       "price": 11.49,
       "rating": 4.7,
-      "reviews": 14641
+      "reviews": 14648
      },
      {
       "rank": 6,
@@ -225,7 +225,7 @@
       "asin": "B0DF472VMZ",
       "price": 24.98,
       "rating": 4.6,
-      "reviews": 16525
+      "reviews": 16554
      },
      {
       "rank": 7,
@@ -233,7 +233,7 @@
       "asin": "B00S93EQUK",
       "price": 11.69,
       "rating": 4.8,
-      "reviews": 93644
+      "reviews": 93662
      },
      {
       "rank": 8,
@@ -241,7 +241,7 @@
       "asin": "B08BR9HBZ3",
       "price": 49.99,
       "rating": 4.6,
-      "reviews": 14903
+      "reviews": 14910
      },
      {
       "rank": 9,
@@ -249,71 +249,71 @@
       "asin": "B0CSZ7WBYW",
       "price": 78.99,
       "rating": 4.7,
-      "reviews": 11166
+      "reviews": 11174
      },
      {
       "rank": 10,
-      "title": "HydroJug Everyday Tumbler 20 oz, Ceramic-Lined Straw Cup, Brown Leopard | Vacuum",
-      "asin": "B0FXYCKB4P",
-      "price": 55.03,
-      "rating": 4.2,
-      "reviews": 1865
-     },
-     {
-      "rank": 11,
-      "title": "Astercook Knife Set, 13 Pieces Kitchen Knives Set with Healthy Anti-Rust Coating",
-      "asin": "B0D9B96TBX",
-      "price": 18.98,
-      "rating": 4.8,
-      "reviews": 7057
-     },
-     {
-      "rank": 12,
-      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip ",
-      "asin": "B0FK124QCT",
-      "price": 28.0,
-      "rating": 4.6,
-      "reviews": 15054
-     },
-     {
-      "rank": 13,
       "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz | Personal",
       "asin": "B09BDG5RP3",
       "price": 28.99,
       "rating": 4.6,
-      "reviews": 14072
+      "reviews": 14075
+     },
+     {
+      "rank": 11,
+      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip ",
+      "asin": "B0FK124QCT",
+      "price": 28.0,
+      "rating": 4.6,
+      "reviews": 15085
+     },
+     {
+      "rank": 12,
+      "title": "Frost Buddy Universal Buddy Insulated Can Cooler, 12 & 16 oz (Matte Black) | Fit",
+      "asin": "B08C7YS3YW",
+      "price": 39.99,
+      "rating": 4.7,
+      "reviews": 12249
+     },
+     {
+      "rank": 13,
+      "title": "HydroJug Everyday Tumbler 14 oz, Ceramic-Lined  Straw Cup, Brown Leopard | Vacuu",
+      "asin": "B0FXYGCYK6",
+      "price": 21.24,
+      "rating": 4.2,
+      "reviews": 1874
      },
      {
       "rank": 14,
-      "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | T",
-      "asin": "B0DR9PMK1W",
-      "price": 26.25,
-      "rating": 4.7,
-      "reviews": 76449
-     },
-     {
-      "rank": 15,
-      "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor",
-      "asin": "B07YP2VH4B",
-      "price": 11.99,
-      "rating": 4.6,
-      "reviews": 92887
-     },
-     {
-      "rank": 16,
-      "title": "KitchenAid All Purpose Kitchen Shears with Protective Sheath Durable Stainless S",
-      "asin": "B07PZF3QS3",
-      "price": 6.99,
-      "rating": 4.8,
-      "reviews": 73242
-     },
-     {
-      "rank": 17,
       "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Mu",
       "asin": "B0764HS4SL",
       "price": 23.74,
       "rating": 4.5,
-      "reviews": 122844
+      "reviews": 122853
+     },
+     {
+      "rank": 15,
+      "title": "KitchenAid Ribbed Soft Silicone Pot Holder 2-Pack Set, Milkshake Tan, 7\"x9\"",
+      "asin": "B08J8H7BQG",
+      "price": 8.1,
+      "rating": 4.6,
+      "reviews": 11040
+     },
+     {
+      "rank": 16,
+      "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor",
+      "asin": "B07YP2VH4B",
+      "price": 11.99,
+      "rating": 4.6,
+      "reviews": 92902
+     },
+     {
+      "rank": 17,
+      "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | T",
+      "asin": "B0DR9PMK1W",
+      "price": 26.25,
+      "rating": 4.7,
+      "reviews": 76477
      },
      {
       "rank": 18,
@@ -321,23 +321,23 @@
       "asin": "B079M8FPTW",
       "price": 21.99,
       "rating": 4.7,
-      "reviews": 19054
+      "reviews": 19056
      },
      {
       "rank": 19,
-      "title": "Frost Buddy Universal Buddy Insulated Can Cooler, 12 & 16 oz (Matte Black) | Fit",
-      "asin": "B08C7YS3YW",
-      "price": 18.11,
-      "rating": 4.7,
-      "reviews": 12247
+      "title": "KitchenAid All Purpose Kitchen Shears with Protective Sheath Durable Stainless S",
+      "asin": "B07PZF3QS3",
+      "price": 6.99,
+      "rating": 4.8,
+      "reviews": 73257
      },
      {
       "rank": 20,
-      "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
-      "asin": "B0FH6YL3XC",
-      "price": 23.73,
-      "rating": 4.5,
-      "reviews": 3883
+      "title": "YETI Rambler 12 oz Travel Bottle - Stainless Steel, Stag Red | Double-Wall Vacuu",
+      "asin": "B0H9ML1BGS",
+      "price": 16.8,
+      "rating": 4.6,
+      "reviews": 3178
      }
     ]
    },
@@ -517,7 +517,7 @@
       "asin": "B0FFTLNC5S",
       "price": 22.79,
       "rating": 4.6,
-      "reviews": 154628
+      "reviews": 154757
      },
      {
       "rank": 2,
@@ -525,15 +525,15 @@
       "asin": "B0FK1C3GDW",
       "price": 35.99,
       "rating": 4.6,
-      "reviews": 15054
+      "reviews": 15085
      },
      {
       "rank": 3,
       "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Pink Sand | Triple ",
       "asin": "B0DGHBV6XS",
-      "price": 46.98,
+      "price": 34.96,
       "rating": 4.5,
-      "reviews": 7503
+      "reviews": 7506
      },
      {
       "rank": 4,
@@ -541,7 +541,7 @@
       "asin": "B0B4KK73NB",
       "price": 19.99,
       "rating": 4.4,
-      "reviews": 18026
+      "reviews": 18037
      },
      {
       "rank": 5,
@@ -549,31 +549,31 @@
       "asin": "B0CG65PYBV",
       "price": 16.99,
       "rating": 4.6,
-      "reviews": 9744
+      "reviews": 9747
      },
      {
       "rank": 6,
-      "title": "OLIGHT IMINI 2 Rechargeable EDC Keychain Mini Flashlight Black | 50LM and 21M Th",
-      "asin": "B0C54ZH8WW",
-      "price": 11.99,
-      "rating": 4.7,
-      "reviews": 10123
-     },
-     {
-      "rank": 7,
-      "title": "NBA 2K27 - PlayStation 5",
-      "asin": "B0H9Z71PJK",
-      "price": 29.97,
-      "rating": 4.8,
-      "reviews": 2
-     },
-     {
-      "rank": 8,
       "title": "Callaway Golf Supersoft Golf Balls",
       "asin": "B0DHT5XZR1",
       "price": 22.5,
       "rating": 4.8,
-      "reviews": 8427
+      "reviews": 8437
+     },
+     {
+      "rank": 7,
+      "title": "OLIGHT IMINI 2 Rechargeable EDC Keychain Mini Flashlight Black | 50LM and 21M Th",
+      "asin": "B0C54ZH8WW",
+      "price": 11.99,
+      "rating": 4.7,
+      "reviews": 10131
+     },
+     {
+      "rank": 8,
+      "title": "YETI Rambler 16 oz Travel Bottle - Stainless Steel, Royal Blue | Double-Wall Vac",
+      "asin": "B0GP8SDMNW",
+      "price": 32.0,
+      "rating": 4.6,
+      "reviews": 3178
      },
      {
       "rank": 9,
@@ -581,71 +581,71 @@
       "asin": "B093R78QKY",
       "price": 24.69,
       "rating": 4.7,
-      "reviews": 11013
+      "reviews": 11014
      },
      {
       "rank": 10,
-      "title": "Frost Buddy Bottle Buddy 24 oz Insulated Water Bottle (Basketball Drip) | Straw ",
-      "asin": "B0H45QFSFL",
-      "price": 23.99,
-      "rating": 4.5,
-      "reviews": 2254
+      "title": "NBA 2K27 - PlayStation 5",
+      "asin": "B0H9Z71PJK",
+      "price": 29.97,
+      "rating": 4.8,
+      "reviews": 2
      },
      {
       "rank": 11,
+      "title": "Hydro Flask Micro Bottle - Leak Proof Purse or Pocket Flask - Insulated Mini Wat",
+      "asin": "B0FVNTHFVH",
+      "price": 24.95,
+      "rating": 4.6,
+      "reviews": 2487
+     },
+     {
+      "rank": 12,
       "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ult",
       "asin": "B07S1BNNYD",
       "price": 9.99,
       "rating": 4.6,
-      "reviews": 27622
-     },
-     {
-      "rank": 12,
-      "title": "EA SPORTS FC 27 Standard Edition PlayStation5 |Physical Disc I VideoGame |Englis",
-      "asin": "B0H9SYK5Q7",
-      "price": 29.95,
-      "rating": 4.6,
-      "reviews": null
+      "reviews": 27628
      },
      {
       "rank": 13,
+      "title": "Frost Buddy Bottle Buddy 24 oz Insulated Water Bottle (Basketball Drip) | Straw ",
+      "asin": "B0H45QFSFL",
+      "price": 23.99,
+      "rating": 4.5,
+      "reviews": 2256
+     },
+     {
+      "rank": 14,
       "title": "Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Conne",
       "asin": "B0BZ8MB4KM",
       "price": 23.99,
       "rating": 4.0,
-      "reviews": 12647
-     },
-     {
-      "rank": 14,
-      "title": "YETI Rambler 16 oz Travel Bottle - Stainless Steel, Royal Blue | Double-Wall Vac",
-      "asin": "B0GP8SDMNW",
-      "price": 19.2,
-      "rating": 4.6,
-      "reviews": 3171
+      "reviews": 12652
      },
      {
       "rank": 15,
-      "title": "CAP Rubber Coated Dumbbell Weights, Free Weights for Home Gym Strength Training,",
-      "asin": "B0D8RBG3H6",
-      "price": 43.69,
-      "rating": 4.6,
-      "reviews": 7587
-     },
-     {
-      "rank": 16,
       "title": "LHKNL Headlamp Flashlight, Lumen Bright Head Lamps LED Rechargeable Camping | Ul",
       "asin": "B08D66HCXW",
       "price": 15.19,
       "rating": 4.5,
-      "reviews": 38283
+      "reviews": 38300
+     },
+     {
+      "rank": 16,
+      "title": "Franklin Sports X-40 Outdoor Pickleballs - USAP Approved",
+      "asin": "B074P8MZW9",
+      "price": 15.67,
+      "rating": 4.7,
+      "reviews": 26415
      },
      {
       "rank": 17,
-      "title": "HOTWAVE Push Up Board, Portable PushUp Board, Foldable 20 in 1 Push Up Bar | Mul",
-      "asin": "B0B73XM8ZB",
-      "price": 31.99,
-      "rating": 4.5,
-      "reviews": 6264
+      "title": "EA SPORTS FC 27 Standard Edition PlayStation5 |Physical Disc I VideoGame |Englis",
+      "asin": "B0H9SYK5Q7",
+      "price": 45.99,
+      "rating": 4.6,
+      "reviews": null
      },
      {
       "rank": 18,
@@ -653,7 +653,7 @@
       "asin": "B0CCYMV1T1",
       "price": 32.29,
       "rating": 4.6,
-      "reviews": 8551
+      "reviews": 8555
      },
      {
       "rank": 19,
@@ -661,15 +661,15 @@
       "asin": "B0H51TZRMM",
       "price": 22.5,
       "rating": 4.5,
-      "reviews": 9902
+      "reviews": 9905
      },
      {
       "rank": 20,
-      "title": "AXV Vibration Plate Exercise Machine Fitness Platform Body Vibrating Board | Pow",
-      "asin": "B0GXHR4CR9",
-      "price": 59.99,
-      "rating": 4.5,
-      "reviews": 16284
+      "title": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "asin": "B01LR5RG08",
+      "price": 8.79,
+      "rating": 4.8,
+      "reviews": 13525
      }
     ]
    }
