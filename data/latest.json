@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09 01:00",
- "generatedDate": "2026-12-09",
+ "generatedAt": "2026-12-10 01:16",
+ "generatedDate": "2026-12-10",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-09",
-  "fetchedAt": "2026-12-09 01:00",
+  "date": "2026-12-10",
+  "fetchedAt": "2026-12-10 01:16",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,23 +19,23 @@
       "asin": "B0009X29WK",
       "price": 22.99,
       "rating": 4.3,
-      "reviews": 98260
+      "reviews": 98285
      },
      {
       "rank": 2,
-      "title": "Amazon Basics Leak-Proof Dog and Puppy Potty Training Pee Pads with Quick-Dry 5-",
-      "asin": "B00MW8G62E",
-      "price": 19.2,
-      "rating": 4.4,
-      "reviews": 220919
-     },
-     {
-      "rank": 3,
       "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Fr",
       "asin": "B09BBL8T4Z",
       "price": 5.99,
       "rating": 4.3,
-      "reviews": 91269
+      "reviews": 91316
+     },
+     {
+      "rank": 3,
+      "title": "Amazon Basics Leak-Proof Dog and Puppy Potty Training Pee Pads with Quick-Dry 5-",
+      "asin": "B00MW8G62E",
+      "price": 19.2,
+      "rating": 4.4,
+      "reviews": 220922
      },
      {
       "rank": 4,
@@ -43,7 +43,7 @@
       "asin": "B00JN9IWNG",
       "price": 28.06,
       "rating": 4.7,
-      "reviews": 56096
+      "reviews": 56115
      },
      {
       "rank": 5,
@@ -51,7 +51,7 @@
       "asin": "B07D323MFZ",
       "price": 32.96,
       "rating": 4.9,
-      "reviews": 14145
+      "reviews": 14152
      },
      {
       "rank": 6,
@@ -59,7 +59,7 @@
       "asin": "B0DC8ZMR1P",
       "price": 99.99,
       "rating": 4.2,
-      "reviews": 9991
+      "reviews": 10047
      },
      {
       "rank": 7,
@@ -67,7 +67,7 @@
       "asin": "B00BSYR7K8",
       "price": 14.99,
       "rating": 4.8,
-      "reviews": 249598
+      "reviews": 249630
      },
      {
       "rank": 8,
@@ -75,7 +75,7 @@
       "asin": "B01LNB6SA0",
       "price": 14.94,
       "rating": 4.8,
-      "reviews": 74524
+      "reviews": 74559
      },
      {
       "rank": 9,
@@ -83,7 +83,7 @@
       "asin": "B000VDR8LA",
       "price": 11.16,
       "rating": 4.6,
-      "reviews": 92800
+      "reviews": 92831
      },
      {
       "rank": 10,
@@ -91,87 +91,87 @@
       "asin": "B07NHL31CC",
       "price": 9.99,
       "rating": 4.7,
-      "reviews": 72789
+      "reviews": 72838
      },
      {
       "rank": 11,
-      "title": "Milk-Bone Original Medium Dog Biscuits, 10 lb Box | 280+ treats, classic meaty t",
-      "asin": "B000I82DTU",
-      "price": 23.9,
+      "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
+      "asin": "B0018CLXTG",
+      "price": 14.98,
       "rating": 4.8,
-      "reviews": 84253
+      "reviews": 84277
      },
      {
       "rank": 12,
-      "title": "HONEY CARE All-Absorb A26 Male Dog Wrap, 50 Count, Small",
-      "asin": "B07C22NTL4",
-      "price": 17.7,
-      "rating": 4.6,
-      "reviews": 49762
-     },
-     {
-      "rank": 13,
-      "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-recomm",
-      "asin": "B07S2TDDCK",
-      "price": 19.96,
-      "rating": 4.8,
-      "reviews": 23048
-     },
-     {
-      "rank": 14,
       "title": "Blue Buffalo Health Bars Pumpkin & Cinnamon Dog Biscuits, 16 oz | Oven-Baked, Cr",
       "asin": "B003P9XG68",
       "price": 4.98,
       "rating": 4.7,
-      "reviews": 10517
+      "reviews": 10523
+     },
+     {
+      "rank": 13,
+      "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-Recomm",
+      "asin": "B07S2TDDCK",
+      "price": 19.96,
+      "rating": 4.8,
+      "reviews": 23050
+     },
+     {
+      "rank": 14,
+      "title": "HONEY CARE All-Absorb A26 Male Dog Wrap, 50 Count, Small",
+      "asin": "B07C22NTL4",
+      "price": 17.7,
+      "rating": 4.6,
+      "reviews": 49763
      },
      {
       "rank": 15,
-      "title": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odo",
-      "asin": "B089LLHMQL",
-      "price": 18.5,
-      "rating": 4.5,
-      "reviews": 42580
-     },
-     {
-      "rank": 16,
       "title": "Purina Pro Plan Complete Essentials Chicken & Rice Dry Dog Food, 35 lb Bag | Shr",
       "asin": "B001QCKS4O",
       "price": null,
       "rating": 4.6,
-      "reviews": 16642
+      "reviews": 16647
+     },
+     {
+      "rank": 16,
+      "title": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odo",
+      "asin": "B089LLHMQL",
+      "price": 18.5,
+      "rating": 4.5,
+      "reviews": 42610
      },
      {
       "rank": 17,
-      "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | For",
-      "asin": "B001650NNW",
-      "price": 30.99,
-      "rating": 4.7,
-      "reviews": 50483
+      "title": "Greenies Teenie Original Natural Dental Dog Treats, Chicken, 43 Count | Veterina",
+      "asin": "B000KAHPZ8",
+      "price": 17.96,
+      "rating": 4.8,
+      "reviews": 75810
      },
      {
       "rank": 18,
       "title": "Purina ONE Lamb and Rice Formula Dry Dog Food for Digestive Support | Dog food w",
       "asin": "B009IOCCD2",
-      "price": 44.08,
+      "price": 48.98,
       "rating": 4.7,
-      "reviews": 24152
+      "reviews": 24155
      },
      {
       "rank": 19,
+      "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | For",
+      "asin": "B001650NNW",
+      "price": 30.99,
+      "rating": 4.7,
+      "reviews": 50496
+     },
+     {
+      "rank": 20,
       "title": "Sheba Perfect Portions Cuts Wet Cat Food, Multipack, 2.6 oz, 24 ct | Chicken, Sa",
       "asin": "B072DTFZHL",
       "price": 25.16,
       "rating": 4.7,
-      "reviews": 21321
-     },
-     {
-      "rank": 20,
-      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chi",
-      "asin": "B09K8YYVWV",
-      "price": 14.97,
-      "rating": 4.7,
-      "reviews": 30037
+      "reviews": 21323
      }
     ]
    },
@@ -181,27 +181,27 @@
     "items": [
      {
       "rank": 1,
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall ",
-      "asin": "B0CQVWW5QK",
-      "price": 23.99,
-      "rating": 4.6,
-      "reviews": 22351
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and St",
+      "asin": "B0CP9Z56SW",
+      "price": 41.99,
+      "rating": 4.7,
+      "reviews": 209178
      },
      {
       "rank": 2,
-      "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark | 2-in-1 Sip or",
-      "asin": "B085DTZQNZ",
-      "price": 29.97,
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-",
+      "asin": "B0H4X1SBC7",
+      "price": 26.99,
       "rating": 4.6,
-      "reviews": 150024
+      "reviews": 22396
      },
      {
       "rank": 3,
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and St",
-      "asin": "B0CP9Z56SW",
-      "price": 22.5,
-      "rating": 4.7,
-      "reviews": 209085
+      "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spou",
+      "asin": "B0BZYCJK89",
+      "price": 29.99,
+      "rating": 4.6,
+      "reviews": 150180
      },
      {
       "rank": 4,
@@ -209,63 +209,63 @@
       "asin": "B0DF472VMZ",
       "price": 24.98,
       "rating": 4.6,
-      "reviews": 16997
+      "reviews": 17031
      },
      {
       "rank": 5,
-      "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Brig",
-      "asin": "B0GVM8N2CK",
-      "price": 15.98,
-      "rating": 4.7,
-      "reviews": 4233
-     },
-     {
-      "rank": 6,
       "title": "bella Fits-Anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
       "asin": "B0CYJBB2JQ",
       "price": 19.99,
       "rating": 4.2,
-      "reviews": 23999
+      "reviews": 24079
      },
      {
-      "rank": 7,
+      "rank": 6,
       "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
       "asin": "B00S93EQUK",
       "price": 14.97,
       "rating": 4.8,
-      "reviews": 93908
+      "reviews": 93937
+     },
+     {
+      "rank": 7,
+      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal",
+      "asin": "B09BDGQYW5",
+      "price": 33.07,
+      "rating": 4.6,
+      "reviews": 14137
      },
      {
       "rank": 8,
-      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal",
-      "asin": "B09BDGQYW5",
-      "price": 35.01,
-      "rating": 4.6,
-      "reviews": 14131
-     },
-     {
-      "rank": 9,
       "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusabl",
       "asin": "B0D3ZBFMW6",
       "price": 78.0,
       "rating": 4.6,
-      "reviews": 16655
+      "reviews": 16701
+     },
+     {
+      "rank": 9,
+      "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Brig",
+      "asin": "B0GVM8N2CK",
+      "price": 9.99,
+      "rating": 4.7,
+      "reviews": 4267
      },
      {
       "rank": 10,
-      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip ",
-      "asin": "B0FK124QCT",
-      "price": 34.99,
-      "rating": 4.6,
-      "reviews": 15441
-     },
-     {
-      "rank": 11,
       "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
       "asin": "B0G67239QQ",
       "price": 28.0,
       "rating": 4.8,
-      "reviews": 184565
+      "reviews": 184588
+     },
+     {
+      "rank": 11,
+      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip ",
+      "asin": "B0FK124QCT",
+      "price": 34.99,
+      "rating": 4.6,
+      "reviews": 15491
      },
      {
       "rank": 12,
@@ -273,71 +273,71 @@
       "asin": "B0BYB99QZQ",
       "price": 16.99,
       "rating": 4.8,
-      "reviews": 15060
+      "reviews": 15078
      },
      {
       "rank": 13,
-      "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigg",
-      "asin": "B0CPLVLFK2",
-      "price": 35.95,
-      "rating": 4.5,
-      "reviews": 8766
-     },
-     {
-      "rank": 14,
-      "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor",
-      "asin": "B07YP2VH4B",
-      "price": 14.99,
-      "rating": 4.6,
-      "reviews": 93100
-     },
-     {
-      "rank": 15,
       "title": "HydroJug Ease2o 24oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
       "asin": "B0GN9MV9MS",
       "price": null,
       "rating": 4.3,
-      "reviews": 966
+      "reviews": 972
      },
      {
-      "rank": 16,
-      "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare function, ide",
-      "asin": "B0113UZJE2",
-      "price": 13.99,
-      "rating": 4.6,
-      "reviews": 178897
-     },
-     {
-      "rank": 17,
-      "title": "Dash Fresh Pop Popcorn Maker, Electric Hot Air Popper, 16-Cup, Red | Popcorn Mac",
-      "asin": "B07NWCGNDW",
-      "price": 19.97,
-      "rating": 4.2,
-      "reviews": 36489
-     },
-     {
-      "rank": 18,
-      "title": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
-      "asin": "B08J8GZXKZ",
-      "price": 18.99,
-      "rating": 4.7,
-      "reviews": 14790
-     },
-     {
-      "rank": 19,
-      "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, ",
-      "asin": "B003OAJGJO",
-      "price": 44.99,
-      "rating": 4.6,
-      "reviews": 63539
-     },
-     {
-      "rank": 20,
+      "rank": 14,
       "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
       "asin": "B0FH6YL3XC",
       "price": 24.98,
       "rating": 4.5,
-      "reviews": 4013
+      "reviews": 4031
+     },
+     {
+      "rank": 15,
+      "title": "Dash Fresh Pop Popcorn Maker, Electric Hot Air Popper, 16-Cup, Red | Popcorn Mac",
+      "asin": "B07NWCGNDW",
+      "price": 19.97,
+      "rating": 4.2,
+      "reviews": 36499
+     },
+     {
+      "rank": 16,
+      "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor",
+      "asin": "B07YP2VH4B",
+      "price": 14.99,
+      "rating": 4.6,
+      "reviews": 93129
+     },
+     {
+      "rank": 17,
+      "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare function, ide",
+      "asin": "B0113UZJE2",
+      "price": 13.99,
+      "rating": 4.6,
+      "reviews": 178931
+     },
+     {
+      "rank": 18,
+      "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigg",
+      "asin": "B0CPLVLFK2",
+      "price": 35.95,
+      "rating": 4.5,
+      "reviews": 8785
+     },
+     {
+      "rank": 19,
+      "title": "Christmas Cheesecloth Table Runner Burgundy Red Wedding Birthday Home Decor | Ru",
+      "asin": "B0B2P1126K",
+      "price": 8.99,
+      "rating": 4.7,
+      "reviews": 8368
+     },
+     {
+      "rank": 20,
+      "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green | Sta",
+      "asin": "B0HJ95JL6Z",
+      "price": 99.99,
+      "rating": 4.1,
+      "reviews": 216
      }
     ]
    },
@@ -347,43 +347,43 @@
     "items": [
      {
       "rank": 1,
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall ",
-      "asin": "B0CQVWW5QK",
-      "price": 23.99,
-      "rating": 4.6,
-      "reviews": 22351
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and St",
+      "asin": "B0CP9Z56SW",
+      "price": 41.99,
+      "rating": 4.7,
+      "reviews": 209178
      },
      {
       "rank": 2,
-      "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark | 2-in-1 Sip or",
-      "asin": "B085DTZQNZ",
-      "price": 29.97,
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-",
+      "asin": "B0H4X1SBC7",
+      "price": 26.99,
       "rating": 4.6,
-      "reviews": 150024
+      "reviews": 22396
      },
      {
       "rank": 3,
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and St",
-      "asin": "B0CP9Z56SW",
-      "price": 22.5,
-      "rating": 4.7,
-      "reviews": 209085
+      "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spou",
+      "asin": "B0BZYCJK89",
+      "price": 29.99,
+      "rating": 4.6,
+      "reviews": 150180
      },
      {
       "rank": 4,
-      "title": "Queen Size 4 Piece Sheet Set - Breathable & Cooling Sheets - Dark Grey | Hotel L",
-      "asin": "B06WWRCZXX",
-      "price": 22.16,
-      "rating": 4.5,
-      "reviews": 468772
-     },
-     {
-      "rank": 5,
       "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced C",
       "asin": "B0DF472VMZ",
       "price": 24.98,
       "rating": 4.6,
-      "reviews": 16997
+      "reviews": 17031
+     },
+     {
+      "rank": 5,
+      "title": "Queen Size 4 Piece Sheet Set - Breathable & Cooling Sheets - Dark Grey | Hotel L",
+      "asin": "B06WWRCZXX",
+      "price": 22.16,
+      "rating": 4.5,
+      "reviews": 466868
      },
      {
       "rank": 6,
@@ -391,7 +391,7 @@
       "asin": "B014I8B3LE",
       "price": 10.49,
       "rating": 4.5,
-      "reviews": 484146
+      "reviews": 484257
      },
      {
       "rank": 7,
@@ -399,7 +399,7 @@
       "asin": "B0BQR2BQYZ",
       "price": 6.99,
       "rating": 4.4,
-      "reviews": 46285
+      "reviews": 46324
      },
      {
       "rank": 8,
@@ -407,95 +407,95 @@
       "asin": "B0C1NM42PN",
       "price": 23.98,
       "rating": 4.6,
-      "reviews": 30749
+      "reviews": 30807
      },
      {
       "rank": 9,
       "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Org",
       "asin": "B00FXNAAW2",
-      "price": 17.99,
+      "price": 19.99,
       "rating": 4.8,
-      "reviews": 240735
+      "reviews": 240799
      },
      {
       "rank": 10,
+      "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24",
+      "asin": "B0CTJGJL2T",
+      "price": 16.99,
+      "rating": 4.6,
+      "reviews": 12870
+     },
+     {
+      "rank": 11,
+      "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Blush | Softer Than Silk Pi",
+      "asin": "B07Y3TN3NP",
+      "price": 14.24,
+      "rating": 4.6,
+      "reviews": 31736
+     },
+     {
+      "rank": 12,
       "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Hom",
       "asin": "B0BPLB81LX",
       "price": 17.99,
       "rating": 4.5,
-      "reviews": 30063
-     },
-     {
-      "rank": 11,
-      "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24",
-      "asin": "B0CTJGJL2T",
-      "price": 17.99,
-      "rating": 4.6,
-      "reviews": 12838
-     },
-     {
-      "rank": 12,
-      "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, D",
-      "asin": "B0DC8ZMR1P",
-      "price": 99.99,
-      "rating": 4.2,
-      "reviews": 9991
+      "reviews": 30137
      },
      {
       "rank": 13,
-      "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Poly",
-      "asin": "B08616PS69",
-      "price": 7.19,
-      "rating": 4.5,
-      "reviews": 324328
-     },
-     {
-      "rank": 14,
-      "title": "PREXTEX Christmas Lights Clear Outdoor and Indoor Lights - Ultra Bright Incandes",
-      "asin": "B075LQ4WTF",
-      "price": 14.74,
-      "rating": 4.4,
-      "reviews": 34736
-     },
-     {
-      "rank": 15,
-      "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Wa",
-      "asin": "B08QRFZ6TH",
-      "price": 8.95,
-      "rating": 4.5,
-      "reviews": 103745
-     },
-     {
-      "rank": 16,
-      "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock",
-      "asin": "B0BFC7WQ6R",
-      "price": 44.99,
-      "rating": 4.5,
-      "reviews": 47800
-     },
-     {
-      "rank": 17,
       "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 20",
       "asin": "B0C6FCKQML",
       "price": 35.12,
       "rating": 4.6,
-      "reviews": 22732
+      "reviews": 22770
+     },
+     {
+      "rank": 14,
+      "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, D",
+      "asin": "B0DC8ZMR1P",
+      "price": 99.99,
+      "rating": 4.2,
+      "reviews": 10047
+     },
+     {
+      "rank": 15,
+      "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock",
+      "asin": "B0BFC7WQ6R",
+      "price": 44.99,
+      "rating": 4.5,
+      "reviews": 47850
+     },
+     {
+      "rank": 16,
+      "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Poly",
+      "asin": "B08616PS69",
+      "price": 7.19,
+      "rating": 4.5,
+      "reviews": 324368
+     },
+     {
+      "rank": 17,
+      "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Wa",
+      "asin": "B08QRFZ6TH",
+      "price": 8.95,
+      "rating": 4.5,
+      "reviews": 103789
      },
      {
       "rank": 18,
+      "title": "PREXTEX Christmas Lights Clear Outdoor and Indoor Lights - Ultra Bright Incandes",
+      "asin": "B075LQ4WTF",
+      "price": 14.74,
+      "rating": 4.4,
+      "reviews": 34751
+     },
+     {
+      "rank": 19,
       "title": "BISSELL Little Green Mini Portable Carpet Cleaner, 4075 | HydroRinse self-cleani",
       "asin": "B0DJMP6T3N",
       "price": 79.99,
       "rating": 4.5,
-      "reviews": 12680
-     },
-     {
-      "rank": 19,
-      "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Ivory | Softer Than Silk Pi",
-      "asin": "B07XFQVN57",
-      "price": 14.24,
-      "rating": 4.6,
-      "reviews": 31725
+      "reviews": 12706
      },
      {
       "rank": 20,
@@ -503,7 +503,7 @@
       "asin": "B07S3R6MKJ",
       "price": 5.99,
       "rating": 4.4,
-      "reviews": 40816
+      "reviews": 40837
      }
     ]
    },
@@ -517,31 +517,31 @@
       "asin": "B0FJN3BTPV",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 150024
+      "reviews": 150180
      },
      {
       "rank": 2,
-      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Foggy Tide | 2-in-1 Sip or",
-      "asin": "B0FK1C3GDW",
-      "price": 36.0,
-      "rating": 4.6,
-      "reviews": 15441
+      "title": "Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Conne",
+      "asin": "B0BZ8MB4KM",
+      "price": 26.98,
+      "rating": 4.0,
+      "reviews": 12722
      },
      {
       "rank": 3,
-      "title": "Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Conne",
-      "asin": "B0BZ8MB4KM",
-      "price": 23.99,
-      "rating": 4.0,
-      "reviews": 12718
+      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Denim | 2-in-1 Sip or Swig",
+      "asin": "B0GPSKQN1D",
+      "price": 34.99,
+      "rating": 4.6,
+      "reviews": 15491
      },
      {
       "rank": 4,
       "title": "Hand Warmers Rechargeable 2 Pack, Smart Chips Electric Hand Warmers, 20Hrs Long ",
       "asin": "B0CG65PYBV",
-      "price": 22.99,
+      "price": 24.99,
       "rating": 4.6,
-      "reviews": 9834
+      "reviews": 9855
      },
      {
       "rank": 5,
@@ -549,7 +549,7 @@
       "asin": "B0B4KK73NB",
       "price": 24.99,
       "rating": 4.4,
-      "reviews": 18326
+      "reviews": 18378
      },
      {
       "rank": 6,
@@ -557,7 +557,7 @@
       "asin": "B0H136VQCZ",
       "price": 39.99,
       "rating": 4.5,
-      "reviews": 7584
+      "reviews": 7598
      },
      {
       "rank": 7,
@@ -565,111 +565,111 @@
       "asin": "B0DHT5XZR1",
       "price": 24.99,
       "rating": 4.8,
-      "reviews": 8533
+      "reviews": 8547
      },
      {
       "rank": 8,
-      "title": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
-      "asin": "B01LR5S6HK",
-      "price": 25.97,
-      "rating": 4.8,
-      "reviews": 15982
-     },
-     {
-      "rank": 9,
-      "title": "HotHands Hand Warmers Value Pack, 10 Pairs - America's Favorite Warmer",
-      "asin": "B00D7H9LIA",
-      "price": 7.48,
-      "rating": 4.8,
-      "reviews": 20727
-     },
-     {
-      "rank": 10,
-      "title": "Niorasen Merino Wool Socks for Men & Women, Thermal Winter Crew Warm Socks | sea",
-      "asin": "B0D6RRQCYT",
-      "price": 11.99,
-      "rating": 4.5,
-      "reviews": 3715
-     },
-     {
-      "rank": 11,
       "title": "Hotdot Rechargeable Hand Warmers 2 Pack, LED Temperature & Battery Display, 4 He",
       "asin": "B0FNNCKC3J",
       "price": 17.98,
       "rating": 4.5,
-      "reviews": 7296
+      "reviews": 7268
      },
      {
-      "rank": 12,
+      "rank": 9,
+      "title": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "asin": "B01LR5S6HK",
+      "price": 25.19,
+      "rating": 4.8,
+      "reviews": 15995
+     },
+     {
+      "rank": 10,
+      "title": "HotHands Hand Warmers Value Pack, 10 Pairs - America's Favorite Warmer",
+      "asin": "B00D7H9LIA",
+      "price": 7.48,
+      "rating": 4.8,
+      "reviews": 20742
+     },
+     {
+      "rank": 11,
       "title": "Boomerang for Kids & Adults - 8-12 Year Old Boy Gifts - Glow-in-the-Dark | Stock",
       "asin": "B0GTRF9HWM",
       "price": 9.99,
-      "rating": 4.3,
-      "reviews": 478
+      "rating": 4.4,
+      "reviews": 484
      },
      {
-      "rank": 13,
+      "rank": 12,
       "title": "HotHands Hand Warmers Bulk Pack, 40 Pairs - America's Favorite Warmer",
       "asin": "B0007ZF4OA",
       "price": 25.6,
       "rating": 4.8,
-      "reviews": 52924
+      "reviews": 52929
+     },
+     {
+      "rank": 13,
+      "title": "Niorasen Merino Wool Socks for Men & Women, Thermal Winter Crew Warm Socks | sea",
+      "asin": "B0D6RRQCYT",
+      "price": 11.99,
+      "rating": 4.4,
+      "reviews": 3746
      },
      {
       "rank": 14,
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone | Handle and S",
+      "asin": "B0H48RXWRF",
+      "price": 20.0,
+      "rating": 4.7,
+      "reviews": 209178
+     },
+     {
+      "rank": 15,
       "title": "Titleist Pro V1 Golf Balls",
       "asin": "B0DPN7QZ9R",
       "price": 52.99,
       "rating": 4.8,
-      "reviews": 1694
-     },
-     {
-      "rank": 15,
-      "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ult",
-      "asin": "B07S1BNNYD",
-      "price": 14.99,
-      "rating": 4.6,
-      "reviews": 27705
+      "reviews": 1695
      },
      {
       "rank": 16,
-      "title": "NERO SPORT Ninja Silent Basketball- Soft Foam Indoor Hoop Play | Soundless Ball ",
-      "asin": "B0DB2YK57P",
-      "price": 22.28,
-      "rating": 4.5,
-      "reviews": 879
+      "title": "TOSY Flying Ring - 36 Multicolor RGB or 12 Single-Color LEDs, Super Bright, Chri",
+      "asin": "B0CMP9M725",
+      "price": 15.49,
+      "rating": 4.3,
+      "reviews": 18930
      },
      {
       "rank": 17,
-      "title": "Owala Star Wars FreeSip Sway Stainless Steel Water Bottle 30oz Darth Vader | 2-i",
-      "asin": "B0GTYJXMT7",
-      "price": 39.99,
-      "rating": 4.8,
-      "reviews": 1597
-     },
-     {
-      "rank": 18,
       "title": "LHKNL Headlamp Flashlight, Lumen Bright Head Lamps LED Rechargeable Camping | Ul",
       "asin": "B08D66HCXW",
       "price": 16.98,
       "rating": 4.5,
-      "reviews": 38489
+      "reviews": 38515
+     },
+     {
+      "rank": 18,
+      "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ult",
+      "asin": "B07S1BNNYD",
+      "price": 13.99,
+      "rating": 4.6,
+      "reviews": 27719
      },
      {
       "rank": 19,
-      "title": "NBA 2K27 - PlayStation 5",
-      "asin": "B0H9Z71PJK",
-      "price": 29.97,
-      "rating": 4.8,
-      "reviews": 2
+      "title": "NERO SPORT Ninja Silent Basketball- Soft Foam Indoor Hoop Play | Soundless Ball ",
+      "asin": "B0DB2YK57P",
+      "price": 24.95,
+      "rating": 4.5,
+      "reviews": 881
      },
      {
       "rank": 20,
-      "title": "Gotrax KS1 Kids Kick Scooter, 3 Wheels for Boys & Girls 2+, Gifts | LED Light-Up",
-      "asin": "B0CCYMV1T1",
-      "price": 34.19,
+      "title": "TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Mod",
+      "asin": "B0C3ZTKRGX",
+      "price": 25.99,
       "rating": 4.6,
-      "reviews": 8630
+      "reviews": 14234
      }
     ]
    }
