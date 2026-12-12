@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11 13:26",
- "generatedDate": "2026-12-11",
+ "generatedAt": "2026-12-12 13:30",
+ "generatedDate": "2026-12-12",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-11",
-  "fetchedAt": "2026-12-11 13:26",
+  "date": "2026-12-12",
+  "fetchedAt": "2026-12-12 13:30",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -347,27 +347,27 @@
     "items": [
      {
       "rank": 1,
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and St",
-      "asin": "B0CP9Z56SW",
-      "price": 41.99,
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony | Handle and Straw | 3-Po",
+      "asin": "B0CRMWHW47",
+      "price": 20.0,
       "rating": 4.7,
-      "reviews": 209178
+      "reviews": 209428
      },
      {
       "rank": 2,
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-",
-      "asin": "B0H4X1SBC7",
-      "price": 26.99,
-      "rating": 4.6,
-      "reviews": 22396
-     },
-     {
-      "rank": 3,
       "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spou",
       "asin": "B0BZYCJK89",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 150180
+      "reviews": 150642
+     },
+     {
+      "rank": 3,
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-",
+      "asin": "B0H4X1SBC7",
+      "price": 26.99,
+      "rating": 4.6,
+      "reviews": 22527
      },
      {
       "rank": 4,
@@ -375,7 +375,7 @@
       "asin": "B0DF472VMZ",
       "price": 24.98,
       "rating": 4.6,
-      "reviews": 17031
+      "reviews": 17135
      },
      {
       "rank": 5,
@@ -383,63 +383,63 @@
       "asin": "B06WWRCZXX",
       "price": 22.16,
       "rating": 4.5,
-      "reviews": 466868
+      "reviews": 467389
      },
      {
       "rank": 6,
-      "title": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brus",
-      "asin": "B014I8B3LE",
-      "price": 10.49,
-      "rating": 4.5,
-      "reviews": 484257
-     },
-     {
-      "rank": 7,
-      "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 F",
-      "asin": "B0BQR2BQYZ",
-      "price": 6.99,
-      "rating": 4.4,
-      "reviews": 46324
-     },
-     {
-      "rank": 8,
-      "title": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep ",
-      "asin": "B0C1NM42PN",
-      "price": 23.98,
-      "rating": 4.6,
-      "reviews": 30807
-     },
-     {
-      "rank": 9,
-      "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Org",
-      "asin": "B00FXNAAW2",
-      "price": 19.99,
-      "rating": 4.8,
-      "reviews": 240799
-     },
-     {
-      "rank": 10,
       "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24",
       "asin": "B0CTJGJL2T",
       "price": 16.99,
       "rating": 4.6,
-      "reviews": 12870
+      "reviews": 13006
      },
      {
-      "rank": 11,
+      "rank": 7,
+      "title": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brus",
+      "asin": "B014I8B3LE",
+      "price": 10.49,
+      "rating": 4.7,
+      "reviews": 11866
+     },
+     {
+      "rank": 8,
       "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Blush | Softer Than Silk Pi",
       "asin": "B07Y3TN3NP",
       "price": 14.24,
       "rating": 4.6,
-      "reviews": 31736
+      "reviews": 31770
+     },
+     {
+      "rank": 9,
+      "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 F",
+      "asin": "B0BQR2BQYZ",
+      "price": 6.99,
+      "rating": 4.4,
+      "reviews": 46441
+     },
+     {
+      "rank": 10,
+      "title": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep ",
+      "asin": "B0C1NM42PN",
+      "price": 23.98,
+      "rating": 4.6,
+      "reviews": 30985
+     },
+     {
+      "rank": 11,
+      "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, D",
+      "asin": "B0DC8ZMR1P",
+      "price": 99.99,
+      "rating": 4.2,
+      "reviews": 10201
      },
      {
       "rank": 12,
-      "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Hom",
-      "asin": "B0BPLB81LX",
-      "price": 17.99,
-      "rating": 4.5,
-      "reviews": 30137
+      "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Org",
+      "asin": "B00FXNAAW2",
+      "price": 19.99,
+      "rating": 4.8,
+      "reviews": 240972
      },
      {
       "rank": 13,
@@ -447,63 +447,63 @@
       "asin": "B0C6FCKQML",
       "price": 35.12,
       "rating": 4.6,
-      "reviews": 22770
+      "reviews": 22893
      },
      {
       "rank": 14,
-      "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, D",
-      "asin": "B0DC8ZMR1P",
-      "price": 99.99,
-      "rating": 4.2,
-      "reviews": 10047
-     },
-     {
-      "rank": 15,
       "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock",
       "asin": "B0BFC7WQ6R",
       "price": 44.99,
       "rating": 4.5,
-      "reviews": 47850
+      "reviews": 47959
+     },
+     {
+      "rank": 15,
+      "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Hom",
+      "asin": "B0BPLB81LX",
+      "price": 17.99,
+      "rating": 4.5,
+      "reviews": 30309
      },
      {
       "rank": 16,
+      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
+      "asin": "B00S93EQUK",
+      "price": 12.31,
+      "rating": 4.8,
+      "reviews": 94046
+     },
+     {
+      "rank": 17,
       "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Poly",
       "asin": "B08616PS69",
       "price": 7.19,
       "rating": 4.5,
-      "reviews": 324368
+      "reviews": 324506
      },
      {
-      "rank": 17,
+      "rank": 18,
       "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Wa",
       "asin": "B08QRFZ6TH",
       "price": 8.95,
       "rating": 4.5,
-      "reviews": 103789
-     },
-     {
-      "rank": 18,
-      "title": "PREXTEX Christmas Lights Clear Outdoor and Indoor Lights - Ultra Bright Incandes",
-      "asin": "B075LQ4WTF",
-      "price": 14.74,
-      "rating": 4.4,
-      "reviews": 34751
+      "reviews": 103926
      },
      {
       "rank": 19,
-      "title": "BISSELL Little Green Mini Portable Carpet Cleaner, 4075 | HydroRinse self-cleani",
-      "asin": "B0DJMP6T3N",
-      "price": 79.99,
-      "rating": 4.5,
-      "reviews": 12706
+      "title": "Bedsure Heated Blanket Throw, Soft Electric Blanket with Preheat, Grey | 6 Heat/",
+      "asin": "B0BZR6YBHK",
+      "price": 39.99,
+      "rating": 4.3,
+      "reviews": 10841
      },
      {
       "rank": 20,
-      "title": "Ariceleo Led Fairy Lights Battery Operated, 1 Pack Mini Battery Powered Copper W",
-      "asin": "B07S3R6MKJ",
-      "price": 5.99,
+      "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy t",
+      "asin": "B0C2C9NHZW",
+      "price": 29.77,
       "rating": 4.4,
-      "reviews": 40837
+      "reviews": 29386
      }
     ]
    },
