@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-13 11:26",
- "generatedDate": "2026-12-13",
+ "generatedAt": "2026-12-14 12:11",
+ "generatedDate": "2026-12-14",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-13",
-  "fetchedAt": "2026-12-13 11:26",
+  "date": "2026-12-14",
+  "fetchedAt": "2026-12-14 12:11",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -185,7 +185,7 @@
       "asin": "B0CRMWHW47",
       "price": 20.0,
       "rating": 4.7,
-      "reviews": 209347
+      "reviews": 209592
      },
      {
       "rank": 2,
@@ -193,15 +193,15 @@
       "asin": "B0BZYCJK89",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 150498
+      "reviews": 150922
      },
      {
       "rank": 3,
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-",
-      "asin": "B0H4X1SBC7",
-      "price": 68.73,
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall ",
+      "asin": "B0CQVWW5QK",
+      "price": 23.99,
       "rating": 4.6,
-      "reviews": 22468
+      "reviews": 22696
      },
      {
       "rank": 4,
@@ -209,7 +209,7 @@
       "asin": "B0DF472VMZ",
       "price": 24.98,
       "rating": 4.6,
-      "reviews": 17102
+      "reviews": 17219
      },
      {
       "rank": 5,
@@ -217,23 +217,23 @@
       "asin": "B00S93EQUK",
       "price": 12.31,
       "rating": 4.8,
-      "reviews": 94002
+      "reviews": 94120
      },
      {
       "rank": 6,
-      "title": "bella Fits-Anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
+      "title": "bella Fits-anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk | Ext",
       "asin": "B0CYJBB2JQ",
-      "price": 19.99,
+      "price": 24.98,
       "rating": 4.2,
-      "reviews": 24191
+      "reviews": 24390
      },
      {
       "rank": 7,
       "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal",
       "asin": "B09BDGQYW5",
-      "price": 32.99,
+      "price": 29.99,
       "rating": 4.6,
-      "reviews": 14158
+      "reviews": 14193
      },
      {
       "rank": 8,
@@ -241,7 +241,7 @@
       "asin": "B0D3ZBFMW6",
       "price": 78.0,
       "rating": 4.6,
-      "reviews": 16779
+      "reviews": 16898
      },
      {
       "rank": 9,
@@ -249,7 +249,7 @@
       "asin": "B0G67239QQ",
       "price": 28.0,
       "rating": 4.8,
-      "reviews": 184633
+      "reviews": 184712
      },
      {
       "rank": 10,
@@ -257,87 +257,87 @@
       "asin": "B0BYB99QZQ",
       "price": 16.99,
       "rating": 4.8,
-      "reviews": 15106
+      "reviews": 15143
      },
      {
       "rank": 11,
-      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip ",
-      "asin": "B0FK124QCT",
-      "price": 34.99,
-      "rating": 4.6,
-      "reviews": 15572
-     },
-     {
-      "rank": 12,
-      "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Brig",
-      "asin": "B0GVM8N2CK",
-      "price": 15.98,
-      "rating": 4.8,
-      "reviews": 3722
-     },
-     {
-      "rank": 13,
       "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
       "asin": "B0FH6YL3XC",
       "price": 24.98,
       "rating": 4.5,
-      "reviews": 4059
+      "reviews": 4110
      },
      {
-      "rank": 14,
-      "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare function, ide",
-      "asin": "B0113UZJE2",
-      "price": 9.99,
+      "rank": 12,
+      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip ",
+      "asin": "B0FK124QCT",
+      "price": 34.99,
       "rating": 4.6,
-      "reviews": 179003
+      "reviews": 15740
      },
      {
-      "rank": 15,
+      "rank": 13,
       "title": "Dash Fresh Pop Popcorn Maker, Electric Hot Air Popper, 16-Cup, Red | Popcorn Mac",
       "asin": "B07NWCGNDW",
       "price": 19.97,
       "rating": 4.2,
-      "reviews": 36528
+      "reviews": 36564
      },
      {
-      "rank": 16,
-      "title": "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Dusty Rose | Pres",
-      "asin": "B0GN98YWWR",
-      "price": 20.99,
-      "rating": 4.3,
-      "reviews": 980
-     },
-     {
-      "rank": 17,
-      "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor",
-      "asin": "B07YP2VH4B",
-      "price": 14.99,
-      "rating": 4.6,
-      "reviews": 93170
-     },
-     {
-      "rank": 18,
+      "rank": 14,
       "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Mu",
       "asin": "B0764HS4SL",
       "price": 24.99,
       "rating": 4.5,
-      "reviews": 122997
+      "reviews": 123039
+     },
+     {
+      "rank": 15,
+      "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Black | Built-In Straw & Hand",
+      "asin": "B0DCDGYCPS",
+      "price": 27.0,
+      "rating": 4.7,
+      "reviews": 23114
+     },
+     {
+      "rank": 16,
+      "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare function, ide",
+      "asin": "B0113UZJE2",
+      "price": 9.99,
+      "rating": 4.6,
+      "reviews": 179075
+     },
+     {
+      "rank": 17,
+      "title": "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Black | Pressure-",
+      "asin": "B0GN96ZH2F",
+      "price": 20.99,
+      "rating": 4.4,
+      "reviews": 996
+     },
+     {
+      "rank": 18,
+      "title": "Frost Buddy Universal Buddy Insulated Can Cooler, 12 & 16 oz (Matte Black) | Fit",
+      "asin": "B08C7YS3YW",
+      "price": 27.99,
+      "rating": 4.7,
+      "reviews": 12368
      },
      {
       "rank": 19,
-      "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigg",
-      "asin": "B0CPLVLFK2",
-      "price": 35.95,
-      "rating": null,
-      "reviews": null
+      "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor",
+      "asin": "B07YP2VH4B",
+      "price": 15.01,
+      "rating": 4.6,
+      "reviews": 93219
      },
      {
       "rank": 20,
-      "title": "TrendPlain 16oz Olive Oil Sprayer for Cooking, Silicone Pad, Black | Olive Oil D",
-      "asin": "B0CJF94M8J",
-      "price": 9.99,
-      "rating": 4.6,
-      "reviews": 51430
+      "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Brig",
+      "asin": "B0GVM8N2CK",
+      "price": 15.98,
+      "rating": 4.8,
+      "reviews": 3849
      }
     ]
    },
@@ -351,7 +351,7 @@
       "asin": "B0CRMWHW47",
       "price": 20.0,
       "rating": 4.7,
-      "reviews": 209428
+      "reviews": 209592
      },
      {
       "rank": 2,
@@ -359,15 +359,15 @@
       "asin": "B0BZYCJK89",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 150642
+      "reviews": 150922
      },
      {
       "rank": 3,
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-",
-      "asin": "B0H4X1SBC7",
-      "price": 26.99,
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall ",
+      "asin": "B0CQVWW5QK",
+      "price": 23.99,
       "rating": 4.6,
-      "reviews": 22527
+      "reviews": 22696
      },
      {
       "rank": 4,
@@ -375,7 +375,7 @@
       "asin": "B0DF472VMZ",
       "price": 24.98,
       "rating": 4.6,
-      "reviews": 17135
+      "reviews": 17219
      },
      {
       "rank": 5,
@@ -383,7 +383,7 @@
       "asin": "B06WWRCZXX",
       "price": 22.16,
       "rating": 4.5,
-      "reviews": 467389
+      "reviews": 467657
      },
      {
       "rank": 6,
@@ -391,23 +391,23 @@
       "asin": "B0CTJGJL2T",
       "price": 16.99,
       "rating": 4.6,
-      "reviews": 13006
+      "reviews": 13085
      },
      {
       "rank": 7,
-      "title": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brus",
-      "asin": "B014I8B3LE",
-      "price": 10.49,
-      "rating": 4.7,
-      "reviews": 11866
-     },
-     {
-      "rank": 8,
       "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Blush | Softer Than Silk Pi",
       "asin": "B07Y3TN3NP",
       "price": 14.24,
       "rating": 4.6,
-      "reviews": 31770
+      "reviews": 31795
+     },
+     {
+      "rank": 8,
+      "title": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brus",
+      "asin": "B014I8B3LE",
+      "price": 10.47,
+      "rating": 4.7,
+      "reviews": 11921
      },
      {
       "rank": 9,
@@ -415,7 +415,7 @@
       "asin": "B0BQR2BQYZ",
       "price": 6.99,
       "rating": 4.4,
-      "reviews": 46441
+      "reviews": 46507
      },
      {
       "rank": 10,
@@ -423,7 +423,7 @@
       "asin": "B0C1NM42PN",
       "price": 23.98,
       "rating": 4.6,
-      "reviews": 30985
+      "reviews": 31128
      },
      {
       "rank": 11,
@@ -431,79 +431,79 @@
       "asin": "B0DC8ZMR1P",
       "price": 99.99,
       "rating": 4.2,
-      "reviews": 10201
+      "reviews": 10276
      },
      {
       "rank": 12,
-      "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Org",
-      "asin": "B00FXNAAW2",
-      "price": 19.99,
+      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
+      "asin": "B00S93EQUK",
+      "price": 12.31,
       "rating": 4.8,
-      "reviews": 240972
+      "reviews": 94120
      },
      {
       "rank": 13,
-      "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 20",
-      "asin": "B0C6FCKQML",
-      "price": 35.12,
-      "rating": 4.6,
-      "reviews": 22893
-     },
-     {
-      "rank": 14,
       "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock",
       "asin": "B0BFC7WQ6R",
       "price": 44.99,
       "rating": 4.5,
-      "reviews": 47959
+      "reviews": 48034
+     },
+     {
+      "rank": 14,
+      "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Org",
+      "asin": "B00FXNAAW2",
+      "price": 19.99,
+      "rating": 4.8,
+      "reviews": 241097
      },
      {
       "rank": 15,
       "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Hom",
       "asin": "B0BPLB81LX",
-      "price": 17.99,
-      "rating": 4.5,
-      "reviews": 30309
+      "price": 21.99,
+      "rating": 4.6,
+      "reviews": 30397
      },
      {
       "rank": 16,
-      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
-      "asin": "B00S93EQUK",
-      "price": 12.31,
-      "rating": 4.8,
-      "reviews": 94046
+      "title": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Can",
+      "asin": "B0DZFGTCLR",
+      "price": 15.99,
+      "rating": 4.6,
+      "reviews": 7962
      },
      {
       "rank": 17,
-      "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Poly",
-      "asin": "B08616PS69",
-      "price": 7.19,
-      "rating": 4.5,
-      "reviews": 324506
+      "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 20",
+      "asin": "B0C6FCKQML",
+      "price": 35.12,
+      "rating": 4.6,
+      "reviews": 22974
      },
      {
       "rank": 18,
+      "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Poly",
+      "asin": "B08616PS69",
+      "price": 7.99,
+      "rating": 4.5,
+      "reviews": 324610
+     },
+     {
+      "rank": 19,
       "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Wa",
       "asin": "B08QRFZ6TH",
       "price": 8.95,
       "rating": 4.5,
-      "reviews": 103926
-     },
-     {
-      "rank": 19,
-      "title": "Bedsure Heated Blanket Throw, Soft Electric Blanket with Preheat, Grey | 6 Heat/",
-      "asin": "B0BZR6YBHK",
-      "price": 39.99,
-      "rating": 4.3,
-      "reviews": 10841
+      "reviews": 104007
      },
      {
       "rank": 20,
-      "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy t",
+      "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 28dB | Easy t",
       "asin": "B0C2C9NHZW",
       "price": 29.77,
       "rating": 4.4,
-      "reviews": 29386
+      "reviews": 60794
      }
     ]
    },
