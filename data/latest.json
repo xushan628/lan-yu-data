@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15 18:04",
- "generatedDate": "2026-12-15",
+ "generatedAt": "2026-12-16 10:53",
+ "generatedDate": "2026-12-16",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-15",
-  "fetchedAt": "2026-12-15 18:04",
+  "date": "2026-12-16",
+  "fetchedAt": "2026-12-16 10:53",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -347,19 +347,19 @@
     "items": [
      {
       "rank": 1,
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony | Handle and Straw | 3-Po",
-      "asin": "B0CRMWHW47",
-      "price": 20.0,
-      "rating": 4.7,
-      "reviews": 209592
-     },
-     {
-      "rank": 2,
       "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spou",
       "asin": "B0BZYCJK89",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 150922
+      "reviews": 151094
+     },
+     {
+      "rank": 2,
+      "title": "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position",
+      "asin": "B0CP9YB3Q4",
+      "price": 20.0,
+      "rating": 4.7,
+      "reviews": 209695
      },
      {
       "rank": 3,
@@ -367,7 +367,7 @@
       "asin": "B0CQVWW5QK",
       "price": 23.99,
       "rating": 4.6,
-      "reviews": 22696
+      "reviews": 22794
      },
      {
       "rank": 4,
@@ -375,71 +375,71 @@
       "asin": "B0DF472VMZ",
       "price": 24.98,
       "rating": 4.6,
-      "reviews": 17219
+      "reviews": 17273
      },
      {
       "rank": 5,
-      "title": "Queen Size 4 Piece Sheet Set - Breathable & Cooling Sheets - Dark Grey | Hotel L",
-      "asin": "B06WWRCZXX",
-      "price": 22.16,
-      "rating": 4.5,
-      "reviews": 467657
-     },
-     {
-      "rank": 6,
       "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24",
       "asin": "B0CTJGJL2T",
       "price": 16.99,
       "rating": 4.6,
-      "reviews": 13085
+      "reviews": 13130
+     },
+     {
+      "rank": 6,
+      "title": "Queen Size 4 Piece Sheet Set - Breathable & Cooling Sheets - Dark Grey | Hotel L",
+      "asin": "B06WWRCZXX",
+      "price": 22.16,
+      "rating": 4.5,
+      "reviews": 467825
      },
      {
       "rank": 7,
       "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Blush | Softer Than Silk Pi",
       "asin": "B07Y3TN3NP",
-      "price": 14.24,
+      "price": 18.99,
       "rating": 4.6,
-      "reviews": 31795
+      "reviews": 31816
      },
      {
       "rank": 8,
-      "title": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brus",
-      "asin": "B014I8B3LE",
-      "price": 10.47,
-      "rating": 4.7,
-      "reviews": 11921
-     },
-     {
-      "rank": 9,
       "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 F",
       "asin": "B0BQR2BQYZ",
       "price": 6.99,
       "rating": 4.4,
-      "reviews": 46507
+      "reviews": 46558
+     },
+     {
+      "rank": 9,
+      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz | Personal",
+      "asin": "B09BDG5RP3",
+      "price": 29.99,
+      "rating": 4.6,
+      "reviews": 14209
      },
      {
       "rank": 10,
-      "title": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep ",
-      "asin": "B0C1NM42PN",
-      "price": 23.98,
-      "rating": 4.6,
-      "reviews": 31128
+      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
+      "asin": "B00S93EQUK",
+      "price": 14.97,
+      "rating": 4.8,
+      "reviews": 94159
      },
      {
       "rank": 11,
-      "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, D",
-      "asin": "B0DC8ZMR1P",
-      "price": 99.99,
-      "rating": 4.2,
-      "reviews": 10276
+      "title": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brus",
+      "asin": "B014I8B3LE",
+      "price": 8.67,
+      "rating": 4.7,
+      "reviews": 11922
      },
      {
       "rank": 12,
-      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
-      "asin": "B00S93EQUK",
-      "price": 12.31,
-      "rating": 4.8,
-      "reviews": 94120
+      "title": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Can",
+      "asin": "B0DZFGTCLR",
+      "price": 17.99,
+      "rating": 4.6,
+      "reviews": 7987
      },
      {
       "rank": 13,
@@ -447,63 +447,63 @@
       "asin": "B0BFC7WQ6R",
       "price": 44.99,
       "rating": 4.5,
-      "reviews": 48034
+      "reviews": 48067
      },
      {
       "rank": 14,
+      "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, D",
+      "asin": "B0DC8ZMR1P",
+      "price": 99.99,
+      "rating": 4.2,
+      "reviews": 10349
+     },
+     {
+      "rank": 15,
+      "title": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep ",
+      "asin": "B0C1NM42PN",
+      "price": 23.98,
+      "rating": 4.6,
+      "reviews": 31195
+     },
+     {
+      "rank": 16,
       "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Org",
       "asin": "B00FXNAAW2",
       "price": 19.99,
       "rating": 4.8,
-      "reviews": 241097
-     },
-     {
-      "rank": 15,
-      "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Hom",
-      "asin": "B0BPLB81LX",
-      "price": 21.99,
-      "rating": 4.6,
-      "reviews": 30397
-     },
-     {
-      "rank": 16,
-      "title": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Can",
-      "asin": "B0DZFGTCLR",
-      "price": 15.99,
-      "rating": 4.6,
-      "reviews": 7962
+      "reviews": 241175
      },
      {
       "rank": 17,
+      "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Hom",
+      "asin": "B0BPLB81LX",
+      "price": 19.99,
+      "rating": 4.6,
+      "reviews": 30481
+     },
+     {
+      "rank": 18,
       "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 20",
       "asin": "B0C6FCKQML",
       "price": 35.12,
       "rating": 4.6,
-      "reviews": 22974
-     },
-     {
-      "rank": 18,
-      "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Poly",
-      "asin": "B08616PS69",
-      "price": 7.99,
-      "rating": 4.5,
-      "reviews": 324610
+      "reviews": 23026
      },
      {
       "rank": 19,
-      "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Wa",
-      "asin": "B08QRFZ6TH",
-      "price": 8.95,
-      "rating": 4.5,
-      "reviews": 104007
-     },
-     {
-      "rank": 20,
       "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 28dB | Easy t",
       "asin": "B0C2C9NHZW",
       "price": 29.77,
       "rating": 4.4,
-      "reviews": 60794
+      "reviews": 60525
+     },
+     {
+      "rank": 20,
+      "title": "Bedsure Heated Blanket Throw, Soft Electric Blanket with Preheat, Grey | 6 Heat/",
+      "asin": "B0BZR6YBHK",
+      "price": 39.99,
+      "rating": 4.3,
+      "reviews": 10906
      }
     ]
    },
