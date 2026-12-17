@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16 10:53",
- "generatedDate": "2026-12-16",
+ "generatedAt": "2026-12-17 04:29",
+ "generatedDate": "2026-12-17",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-16",
-  "fetchedAt": "2026-12-16 10:53",
+  "date": "2026-12-17",
+  "fetchedAt": "2026-12-17 04:29",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
