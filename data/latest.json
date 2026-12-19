@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18 03:45",
- "generatedDate": "2026-12-18",
+ "generatedAt": "2026-12-19 03:41",
+ "generatedDate": "2026-12-19",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-18",
-  "fetchedAt": "2026-12-18 03:45",
+  "date": "2026-12-19",
+  "fetchedAt": "2026-12-19 03:41",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,39 +19,39 @@
       "asin": "B09BBL8T4Z",
       "price": 5.99,
       "rating": 4.3,
-      "reviews": 91444
+      "reviews": 91676
      },
      {
       "rank": 2,
-      "title": "Amazon Basics Leak-Proof Dog and Puppy Potty Training Pee Pads with Quick-Dry 5-",
-      "asin": "B00MW8G62E",
-      "price": 19.2,
-      "rating": 4.4,
-      "reviews": 220935
-     },
-     {
-      "rank": 3,
-      "title": "Purina Fancy Feast Gravy Lovers Wet Cat Food, 3 oz Cans, 30-Pack | Variety Pack ",
-      "asin": "B00JN9IWNG",
-      "price": 28.06,
-      "rating": 4.7,
-      "reviews": 56165
-     },
-     {
-      "rank": 4,
       "title": "Dr. Elsey's Ultra UnScented Clumping Clay Cat Litter 40 lb. Bag",
       "asin": "B0009X29WK",
       "price": 22.99,
       "rating": 4.3,
-      "reviews": 98375
+      "reviews": 98468
+     },
+     {
+      "rank": 3,
+      "title": "Amazon Basics Leak-Proof Dog and Puppy Potty Training Pee Pads with Quick-Dry 5-",
+      "asin": "B00MW8G3YU",
+      "price": 10.72,
+      "rating": 4.4,
+      "reviews": 220968
+     },
+     {
+      "rank": 4,
+      "title": "Purina Fancy Feast Gravy Lovers Wet Cat Food, 3 oz Cans, 30-Pack | Variety Pack ",
+      "asin": "B00JN9IWNG",
+      "price": 28.06,
+      "rating": 4.7,
+      "reviews": 56205
      },
      {
       "rank": 5,
       "title": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Purée Cat Treat with Green T",
-      "asin": "B07D323MFZ",
-      "price": 32.96,
-      "rating": 4.9,
-      "reviews": 14176
+      "asin": "B0B52D7BBD",
+      "price": 14.79,
+      "rating": 4.8,
+      "reviews": 14271
      },
      {
       "rank": 6,
@@ -59,31 +59,31 @@
       "asin": "B0DC8ZMR1P",
       "price": 99.99,
       "rating": 4.2,
-      "reviews": 10248
+      "reviews": 10514
      },
      {
       "rank": 7,
-      "title": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 ",
-      "asin": "B01LNB6SA0",
-      "price": 14.94,
-      "rating": 4.8,
-      "reviews": 74640
-     },
-     {
-      "rank": 8,
-      "title": "Earth Rated Dog Poop Bags on Refill Rolls, 270 Bags, Lavender | Guaranteed Leak ",
-      "asin": "B00BSYR7K8",
-      "price": 14.99,
-      "rating": 4.8,
-      "reviews": 249770
-     },
-     {
-      "rank": 9,
       "title": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness",
       "asin": "B000VDR8LA",
       "price": 10.99,
       "rating": 4.6,
-      "reviews": 92940
+      "reviews": 139598
+     },
+     {
+      "rank": 8,
+      "title": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 ",
+      "asin": "B01LNB6SA0",
+      "price": 14.94,
+      "rating": 4.8,
+      "reviews": 74772
+     },
+     {
+      "rank": 9,
+      "title": "Earth Rated Dog Poop Bags on Refill Rolls, 270 Bags, Lavender | Guaranteed Leak ",
+      "asin": "B00BSYR7K8",
+      "price": 14.99,
+      "rating": 4.8,
+      "reviews": 249951
      },
      {
       "rank": 10,
@@ -91,31 +91,31 @@
       "asin": "B003P9XG68",
       "price": 4.98,
       "rating": 4.7,
-      "reviews": 10547
+      "reviews": 10582
      },
      {
       "rank": 11,
-      "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
-      "asin": "B0018CLXTG",
-      "price": 14.98,
-      "rating": 4.8,
-      "reviews": 84357
-     },
-     {
-      "rank": 12,
       "title": "Earth Rated Dog Wipes for Paws & Butt, Deodorizing, Unscented, 100ct | Hypoaller",
       "asin": "B07NHL31CC",
       "price": 9.99,
       "rating": 4.7,
-      "reviews": 73013
+      "reviews": 73224
+     },
+     {
+      "rank": 12,
+      "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
+      "asin": "B0018CLXTG",
+      "price": 14.98,
+      "rating": 4.8,
+      "reviews": 84456
      },
      {
       "rank": 13,
-      "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
-      "asin": "B07C22NTL4",
-      "price": 17.7,
+      "title": "Vital Essentials Freeze Dried Dog Treats, Beef Liver, 2.1 oz Bag | Single Ingred",
+      "asin": "B0BWBNT8JX",
+      "price": 5.99,
       "rating": 4.6,
-      "reviews": 49769
+      "reviews": 9593
      },
      {
       "rank": 14,
@@ -123,23 +123,23 @@
       "asin": "B07S2TDDCK",
       "price": 19.96,
       "rating": 4.8,
-      "reviews": 23073
+      "reviews": 23088
      },
      {
       "rank": 15,
-      "title": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odo",
-      "asin": "B089LLHMQL",
-      "price": 18.5,
-      "rating": 4.5,
-      "reviews": 42671
+      "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
+      "asin": "B07C22NTL4",
+      "price": 17.7,
+      "rating": 4.6,
+      "reviews": 49779
      },
      {
       "rank": 16,
-      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chi",
-      "asin": "B09K8YYVWV",
-      "price": 14.97,
-      "rating": 4.7,
-      "reviews": 30058
+      "title": "WOOF Pupsicle Peanut Butter & Beef Refill Pops Dog Treats, Large, 7 Count | For ",
+      "asin": "B0C15N2QB5",
+      "price": 14.99,
+      "rating": 4.5,
+      "reviews": 3446
      },
      {
       "rank": 17,
@@ -147,31 +147,31 @@
       "asin": "B000KAHPZ8",
       "price": 17.96,
       "rating": 4.8,
-      "reviews": 75866
+      "reviews": 75941
      },
      {
       "rank": 18,
+      "title": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odo",
+      "asin": "B089LLHMQL",
+      "price": 18.5,
+      "rating": 4.5,
+      "reviews": 42748
+     },
+     {
+      "rank": 19,
       "title": "Purina Pro Plan Complete Essentials Chicken & Rice Dry Dog Food, 35 lb Bag | Shr",
       "asin": "B001QCKS4O",
       "price": 74.48,
       "rating": 4.6,
-      "reviews": 16658
-     },
-     {
-      "rank": 19,
-      "title": "Purina ONE Lamb and Rice Formula Dry Dog Food for Digestive Support | Dog food w",
-      "asin": "B009IOCCD2",
-      "price": 48.98,
-      "rating": 4.7,
-      "reviews": 24179
+      "reviews": 16669
      },
      {
       "rank": 20,
-      "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1",
-      "asin": "B000R4H2MI",
-      "price": 17.46,
-      "rating": 4.7,
-      "reviews": 27721
+      "title": "Benebone Wishbone Dog Chew Toy for Aggressive Chewers, Real Bacon, Medium | Dura",
+      "asin": "B00CPDWT2M",
+      "price": 12.78,
+      "rating": 4.5,
+      "reviews": 110986
      }
     ]
    },
@@ -181,11 +181,11 @@
     "items": [
      {
       "rank": 1,
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony | Handle and Straw | 3-Po",
-      "asin": "B0CRMWHW47",
-      "price": 20.0,
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and St",
+      "asin": "B0CP9Z56SW",
+      "price": null,
       "rating": 4.7,
-      "reviews": 209592
+      "reviews": 209989
      },
      {
       "rank": 2,
@@ -193,151 +193,151 @@
       "asin": "B0BZYCJK89",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 150922
+      "reviews": 151406
      },
      {
       "rank": 3,
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall ",
-      "asin": "B0CQVWW5QK",
-      "price": 23.99,
-      "rating": 4.6,
-      "reviews": 22696
-     },
-     {
-      "rank": 4,
       "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced C",
       "asin": "B0DF472VMZ",
       "price": 24.98,
       "rating": 4.6,
-      "reviews": 17219
+      "reviews": 17343
+     },
+     {
+      "rank": 4,
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Cer",
+      "asin": "B0H4WB5B3G",
+      "price": 26.99,
+      "rating": 4.6,
+      "reviews": 22903
      },
      {
       "rank": 5,
-      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
-      "asin": "B00S93EQUK",
-      "price": 12.31,
-      "rating": 4.8,
-      "reviews": 94120
+      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz | Personal",
+      "asin": "B09BDG5RP3",
+      "price": 29.99,
+      "rating": 4.6,
+      "reviews": 14225
      },
      {
       "rank": 6,
-      "title": "bella Fits-anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk | Ext",
-      "asin": "B0CYJBB2JQ",
+      "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
+      "asin": "B0FH6YL3XC",
       "price": 24.98,
-      "rating": 4.2,
-      "reviews": 24390
+      "rating": 4.5,
+      "reviews": 4150
      },
      {
       "rank": 7,
-      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal",
-      "asin": "B09BDGQYW5",
-      "price": 29.99,
-      "rating": 4.6,
-      "reviews": 14193
+      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
+      "asin": "B00S93EQUK",
+      "price": 14.97,
+      "rating": 4.8,
+      "reviews": 94181
      },
      {
       "rank": 8,
       "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusabl",
       "asin": "B0D3ZBFMW6",
-      "price": 78.0,
+      "price": 79.0,
       "rating": 4.6,
-      "reviews": 16898
+      "reviews": 16999
      },
      {
       "rank": 9,
-      "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
-      "asin": "B0G67239QQ",
-      "price": 28.0,
-      "rating": 4.8,
-      "reviews": 184712
-     },
-     {
-      "rank": 10,
-      "title": "Sok It JavaSok Iced Coffee & Cold Soda Insulated Neoprene Cup Sleeve (Like Fine ",
-      "asin": "B0BYB99QZQ",
-      "price": 16.99,
-      "rating": 4.8,
-      "reviews": 15143
-     },
-     {
-      "rank": 11,
-      "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
-      "asin": "B0FH6YL3XC",
-      "price": 24.98,
-      "rating": 4.5,
-      "reviews": 4110
-     },
-     {
-      "rank": 12,
-      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip ",
-      "asin": "B0FK124QCT",
-      "price": 34.99,
-      "rating": 4.6,
-      "reviews": 15740
-     },
-     {
-      "rank": 13,
-      "title": "Dash Fresh Pop Popcorn Maker, Electric Hot Air Popper, 16-Cup, Red | Popcorn Mac",
-      "asin": "B07NWCGNDW",
-      "price": 19.97,
-      "rating": 4.2,
-      "reviews": 36564
-     },
-     {
-      "rank": 14,
-      "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Mu",
-      "asin": "B0764HS4SL",
-      "price": 24.99,
-      "rating": 4.5,
-      "reviews": 123039
-     },
-     {
-      "rank": 15,
       "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Black | Built-In Straw & Hand",
       "asin": "B0DCDGYCPS",
       "price": 27.0,
       "rating": 4.7,
-      "reviews": 23114
+      "reviews": 23226
+     },
+     {
+      "rank": 10,
+      "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Mu",
+      "asin": "B0764HS4SL",
+      "price": 24.99,
+      "rating": 4.5,
+      "reviews": 123084
+     },
+     {
+      "rank": 11,
+      "title": "Sok It JavaSok Iced Coffee & Cold Soda Insulated Neoprene Cup Sleeve (Like Fine ",
+      "asin": "B0BYB99QZQ",
+      "price": 16.99,
+      "rating": 4.8,
+      "reviews": 15183
+     },
+     {
+      "rank": 12,
+      "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, ",
+      "asin": "B003OAJGJO",
+      "price": 31.99,
+      "rating": 4.6,
+      "reviews": 63743
+     },
+     {
+      "rank": 13,
+      "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
+      "asin": "B0G67239QQ",
+      "price": 28.0,
+      "rating": 4.8,
+      "reviews": 184829
+     },
+     {
+      "rank": 14,
+      "title": "Dash Fresh Pop Popcorn Maker, Electric Hot Air Popper, 16-Cup, Aqua | Popcorn Ma",
+      "asin": "B07NWCTXHH",
+      "price": 24.99,
+      "rating": 4.2,
+      "reviews": 36600
+     },
+     {
+      "rank": 15,
+      "title": "bella Fits-anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk | Ext",
+      "asin": "B0CYJBB2JQ",
+      "price": 24.98,
+      "rating": 4.2,
+      "reviews": 24513
      },
      {
       "rank": 16,
-      "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare function, ide",
+      "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare Function, Ide",
       "asin": "B0113UZJE2",
       "price": 9.99,
       "rating": 4.6,
-      "reviews": 179075
+      "reviews": 179147
      },
      {
       "rank": 17,
-      "title": "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Black | Pressure-",
-      "asin": "B0GN96ZH2F",
-      "price": 20.99,
-      "rating": 4.4,
-      "reviews": 996
+      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry | 2-in-1 Sip ",
+      "asin": "B0FK1MWXCW",
+      "price": 44.99,
+      "rating": 4.6,
+      "reviews": 15877
      },
      {
       "rank": 18,
-      "title": "Frost Buddy Universal Buddy Insulated Can Cooler, 12 & 16 oz (Matte Black) | Fit",
-      "asin": "B08C7YS3YW",
-      "price": 27.99,
-      "rating": 4.7,
-      "reviews": 12368
+      "title": "HydroJug Ease2o 24oz Insulated Water Bottle, Straw & Chug Lid, Black | Pressure-",
+      "asin": "B0GN8XHYV1",
+      "price": 17.99,
+      "rating": 4.4,
+      "reviews": 1046
      },
      {
       "rank": 19,
-      "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor",
-      "asin": "B07YP2VH4B",
-      "price": 15.01,
-      "rating": 4.6,
-      "reviews": 93219
+      "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigg",
+      "asin": "B0CPLVLFK2",
+      "price": 35.99,
+      "rating": 4.5,
+      "reviews": 8887
      },
      {
       "rank": 20,
-      "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Brig",
-      "asin": "B0GVM8N2CK",
-      "price": 15.98,
-      "rating": 4.8,
-      "reviews": 3849
+      "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | T",
+      "asin": "B0DR9PMK1W",
+      "price": 35.0,
+      "rating": 4.7,
+      "reviews": 21325
      }
     ]
    },
