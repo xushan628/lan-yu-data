@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20 03:27",
- "generatedDate": "2026-12-20",
+ "generatedAt": "2026-12-21 03:46",
+ "generatedDate": "2026-12-21",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-20",
-  "fetchedAt": "2026-12-20 03:27",
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-21 03:46",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,23 +19,23 @@
       "asin": "B09BBL8T4Z",
       "price": 5.99,
       "rating": 4.3,
-      "reviews": 91722
+      "reviews": 91770
      },
      {
       "rank": 2,
-      "title": "Amazon Basics Leak-Proof Dog and Puppy Potty Training Pee Pads with Quick-Dry 5-",
-      "asin": "B00MW8G62E",
-      "price": 19.2,
-      "rating": 4.4,
-      "reviews": 220969
-     },
-     {
-      "rank": 3,
       "title": "Dr. Elsey's Ultra UnScented Clumping Clay Cat Litter 40 lb. Bag",
       "asin": "B0009X29WK",
       "price": 22.99,
       "rating": 4.3,
-      "reviews": 98496
+      "reviews": 98521
+     },
+     {
+      "rank": 3,
+      "title": "Amazon Basics Leak-Proof Dog and Puppy Potty Training Pee Pads with Quick-Dry 5-",
+      "asin": "B00MW8G62E",
+      "price": 19.2,
+      "rating": 4.4,
+      "reviews": 220975
      },
      {
       "rank": 4,
@@ -43,31 +43,31 @@
       "asin": "B00JN9IWNG",
       "price": 28.06,
       "rating": 4.7,
-      "reviews": 56217
+      "reviews": 56226
      },
      {
       "rank": 5,
-      "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, D",
-      "asin": "B0DC8ZMR1P",
-      "price": 99.99,
-      "rating": 4.2,
-      "reviews": 10539
-     },
-     {
-      "rank": 6,
       "title": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Purée Cat Treat with Green T",
       "asin": "B0B52D7BBD",
       "price": 14.79,
       "rating": 4.8,
-      "reviews": 14277
+      "reviews": 14288
      },
      {
-      "rank": 7,
+      "rank": 6,
       "title": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness",
       "asin": "B000VDR8LA",
       "price": 10.99,
       "rating": 4.6,
-      "reviews": 139630
+      "reviews": 139678
+     },
+     {
+      "rank": 7,
+      "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, D",
+      "asin": "B0DC8ZMR1P",
+      "price": 99.99,
+      "rating": 4.2,
+      "reviews": 10584
      },
      {
       "rank": 8,
@@ -75,7 +75,7 @@
       "asin": "B01LNB6SA0",
       "price": 14.94,
       "rating": 4.8,
-      "reviews": 74785
+      "reviews": 74812
      },
      {
       "rank": 9,
@@ -83,7 +83,7 @@
       "asin": "B003P9XG68",
       "price": 4.98,
       "rating": 4.7,
-      "reviews": 10590
+      "reviews": 10594
      },
      {
       "rank": 10,
@@ -91,7 +91,7 @@
       "asin": "B00BSYR7K8",
       "price": 14.99,
       "rating": 4.8,
-      "reviews": 249994
+      "reviews": 250024
      },
      {
       "rank": 11,
@@ -99,79 +99,79 @@
       "asin": "B07NHL31CC",
       "price": 9.99,
       "rating": 4.7,
-      "reviews": 73255
+      "reviews": 73298
      },
      {
       "rank": 12,
-      "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
-      "asin": "B0018CLXTG",
-      "price": 14.98,
-      "rating": 4.8,
-      "reviews": 84481
-     },
-     {
-      "rank": 13,
       "title": "Vital Essentials Freeze Dried Dog Treats, Beef Liver, 2.1 oz Bag | Single Ingred",
       "asin": "B0BWBNT8JX",
       "price": 5.99,
       "rating": 4.6,
-      "reviews": 9607
+      "reviews": 9625
+     },
+     {
+      "rank": 13,
+      "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
+      "asin": "B0018CLXTG",
+      "price": 14.98,
+      "rating": 4.8,
+      "reviews": 84508
      },
      {
       "rank": 14,
-      "title": "WOOF Pupsicle Peanut Butter & Beef Refill Pops Dog Treats, Large, 7 Count | For ",
-      "asin": "B0C15N2QB5",
-      "price": 14.99,
-      "rating": 4.5,
-      "reviews": 3455
-     },
-     {
-      "rank": 15,
-      "title": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the ba",
-      "asin": "B09B2SBHQK",
-      "price": 64.99,
-      "rating": 4.2,
-      "reviews": 75490
-     },
-     {
-      "rank": 16,
-      "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
-      "asin": "B07C22NTL4",
-      "price": 17.7,
-      "rating": 4.6,
-      "reviews": 49782
-     },
-     {
-      "rank": 17,
       "title": "Benebone Wishbone Dog Chew Toy for Aggressive Chewers, Real Bacon, Medium | Dura",
       "asin": "B00CPDWT2M",
       "price": 12.78,
       "rating": 4.5,
-      "reviews": 111003
+      "reviews": 111025
+     },
+     {
+      "rank": 15,
+      "title": "WOOF Pupsicle Peanut Butter & Beef Refill Pops Dog Treats, Large, 7 Count | For ",
+      "asin": "B0C15N2QB5",
+      "price": 14.99,
+      "rating": 4.5,
+      "reviews": 3462
+     },
+     {
+      "rank": 16,
+      "title": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the ba",
+      "asin": "B09B2SBHQK",
+      "price": 64.99,
+      "rating": 4.2,
+      "reviews": 75544
+     },
+     {
+      "rank": 17,
+      "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
+      "asin": "B07C22NTL4",
+      "price": 17.7,
+      "rating": 4.6,
+      "reviews": 49790
      },
      {
       "rank": 18,
-      "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-Recomm",
-      "asin": "B07S2TDDCK",
-      "price": 19.96,
-      "rating": 4.8,
-      "reviews": 23093
-     },
-     {
-      "rank": 19,
       "title": "Greenies Teenie Original Natural Dental Dog Treats, Chicken, 43 Count | Veterina",
       "asin": "B000KAHPZ8",
       "price": 17.96,
       "rating": 4.8,
-      "reviews": 75960
+      "reviews": 75969
+     },
+     {
+      "rank": 19,
+      "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-Recomm",
+      "asin": "B07S2TDDCK",
+      "price": 19.96,
+      "rating": 4.8,
+      "reviews": 23094
      },
      {
       "rank": 20,
-      "title": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odo",
-      "asin": "B089LLHMQL",
-      "price": 18.5,
-      "rating": 4.5,
-      "reviews": 42770
+      "title": "BABORUI Interactive Cat Toy Ball - Automatic Interactive Cat Toys for Indoor Cat",
+      "asin": "B0DLRH694Y",
+      "price": 9.98,
+      "rating": 4.1,
+      "reviews": 7203
      }
     ]
    },
