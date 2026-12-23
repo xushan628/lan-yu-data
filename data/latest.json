@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22 05:20",
- "generatedDate": "2026-12-22",
+ "generatedAt": "2026-12-23 04:37",
+ "generatedDate": "2026-12-23",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-22",
-  "fetchedAt": "2026-12-22 05:20",
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23 04:37",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,7 +19,7 @@
       "asin": "B09BBL8T4Z",
       "price": 5.99,
       "rating": 4.3,
-      "reviews": 91814
+      "reviews": 91861
      },
      {
       "rank": 2,
@@ -27,7 +27,7 @@
       "asin": "B0009X29WK",
       "price": 22.99,
       "rating": 4.3,
-      "reviews": 98542
+      "reviews": 98571
      },
      {
       "rank": 3,
@@ -35,7 +35,7 @@
       "asin": "B00MW8G62E",
       "price": 19.2,
       "rating": 4.4,
-      "reviews": 220993
+      "reviews": 221004
      },
      {
       "rank": 4,
@@ -43,7 +43,7 @@
       "asin": "B00JN9IWNG",
       "price": 28.06,
       "rating": 4.7,
-      "reviews": 56242
+      "reviews": 56254
      },
      {
       "rank": 5,
@@ -51,7 +51,7 @@
       "asin": "B0B52D7BBD",
       "price": 14.79,
       "rating": 4.8,
-      "reviews": 14298
+      "reviews": 14308
      },
      {
       "rank": 6,
@@ -59,31 +59,31 @@
       "asin": "B000VDR8LA",
       "price": 10.99,
       "rating": 4.6,
-      "reviews": 139713
+      "reviews": 139754
      },
      {
       "rank": 7,
-      "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewin",
-      "asin": "B0DC91H3JK",
-      "price": 154.99,
-      "rating": 4.3,
-      "reviews": 10623
-     },
-     {
-      "rank": 8,
       "title": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 ",
       "asin": "B01LNB6SA0",
       "price": 14.94,
       "rating": 4.8,
-      "reviews": 74828
+      "reviews": 74865
      },
      {
-      "rank": 9,
+      "rank": 8,
       "title": "Earth Rated Dog Poop Bags on Refill Rolls, 270 Bags, Lavender | Guaranteed Leak ",
       "asin": "B00BSYR7K8",
       "price": 14.99,
       "rating": 4.8,
-      "reviews": 250061
+      "reviews": 250096
+     },
+     {
+      "rank": 9,
+      "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewin",
+      "asin": "B0DC91H3JK",
+      "price": 154.99,
+      "rating": 4.3,
+      "reviews": 10657
      },
      {
       "rank": 10,
@@ -91,7 +91,7 @@
       "asin": "B003P9XG68",
       "price": 4.98,
       "rating": 4.7,
-      "reviews": 10604
+      "reviews": 10615
      },
      {
       "rank": 11,
@@ -99,7 +99,7 @@
       "asin": "B07NHL31CC",
       "price": 9.99,
       "rating": 4.7,
-      "reviews": 73347
+      "reviews": 73381
      },
      {
       "rank": 12,
@@ -107,7 +107,7 @@
       "asin": "B0BWBNT8JX",
       "price": 5.99,
       "rating": 4.6,
-      "reviews": 9632
+      "reviews": 9647
      },
      {
       "rank": 13,
@@ -115,7 +115,7 @@
       "asin": "B0C15N2QB5",
       "price": 14.99,
       "rating": 4.5,
-      "reviews": 3470
+      "reviews": 3482
      },
      {
       "rank": 14,
@@ -123,7 +123,7 @@
       "asin": "B00CPDWT2M",
       "price": 12.78,
       "rating": 4.5,
-      "reviews": 111046
+      "reviews": 111066
      },
      {
       "rank": 15,
@@ -131,7 +131,7 @@
       "asin": "B0018CLXTG",
       "price": 14.98,
       "rating": 4.8,
-      "reviews": 84537
+      "reviews": 84569
      },
      {
       "rank": 16,
@@ -139,7 +139,7 @@
       "asin": "B07C22NTL4",
       "price": 17.7,
       "rating": 4.6,
-      "reviews": 49797
+      "reviews": 49808
      },
      {
       "rank": 17,
@@ -147,23 +147,23 @@
       "asin": "B07S2TDDCK",
       "price": 19.96,
       "rating": 4.8,
-      "reviews": 23101
+      "reviews": 23103
      },
      {
       "rank": 18,
+      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chi",
+      "asin": "B09K8YYVWV",
+      "price": 14.97,
+      "rating": 4.7,
+      "reviews": 30125
+     },
+     {
+      "rank": 19,
       "title": "Greenies Teenie Original Natural Dental Dog Treats, Chicken, 43 Count | Veterina",
       "asin": "B000KAHPZ8",
       "price": 17.96,
       "rating": 4.8,
-      "reviews": 75988
-     },
-     {
-      "rank": 19,
-      "title": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the ba",
-      "asin": "B09B2SBHQK",
-      "price": 64.99,
-      "rating": 4.2,
-      "reviews": 75584
+      "reviews": 76000
      },
      {
       "rank": 20,
@@ -171,7 +171,7 @@
       "asin": "B089LLHMQL",
       "price": 18.5,
       "rating": 4.5,
-      "reviews": 42812
+      "reviews": 42825
      }
     ]
    },
