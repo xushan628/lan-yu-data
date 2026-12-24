@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23 04:37",
- "generatedDate": "2026-12-23",
+ "generatedAt": "2026-12-24 04:42",
+ "generatedDate": "2026-12-24",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-23",
-  "fetchedAt": "2026-12-23 04:37",
+  "date": "2026-12-24",
+  "fetchedAt": "2026-12-24 04:42",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,7 +19,7 @@
       "asin": "B09BBL8T4Z",
       "price": 5.99,
       "rating": 4.3,
-      "reviews": 91861
+      "reviews": 91915
      },
      {
       "rank": 2,
@@ -27,7 +27,7 @@
       "asin": "B0009X29WK",
       "price": 22.99,
       "rating": 4.3,
-      "reviews": 98571
+      "reviews": 98593
      },
      {
       "rank": 3,
@@ -35,7 +35,7 @@
       "asin": "B00MW8G62E",
       "price": 19.2,
       "rating": 4.4,
-      "reviews": 221004
+      "reviews": 221026
      },
      {
       "rank": 4,
@@ -43,23 +43,23 @@
       "asin": "B00JN9IWNG",
       "price": 28.06,
       "rating": 4.7,
-      "reviews": 56254
+      "reviews": 56217
      },
      {
       "rank": 5,
-      "title": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Purée Cat Treat with Green T",
-      "asin": "B0B52D7BBD",
-      "price": 14.79,
-      "rating": 4.8,
-      "reviews": 14308
-     },
-     {
-      "rank": 6,
       "title": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness",
       "asin": "B000VDR8LA",
       "price": 10.99,
       "rating": 4.6,
-      "reviews": 139754
+      "reviews": 139802
+     },
+     {
+      "rank": 6,
+      "title": "INABA Churu Cat Treats, Chicken Variety | Lickable, Squeezable Creamy Purée, Gre",
+      "asin": "B0B52D7BBD",
+      "price": 14.79,
+      "rating": 4.8,
+      "reviews": 14319
      },
      {
       "rank": 7,
@@ -67,7 +67,7 @@
       "asin": "B01LNB6SA0",
       "price": 14.94,
       "rating": 4.8,
-      "reviews": 74865
+      "reviews": 74891
      },
      {
       "rank": 8,
@@ -75,23 +75,23 @@
       "asin": "B00BSYR7K8",
       "price": 14.99,
       "rating": 4.8,
-      "reviews": 250096
+      "reviews": 250147
      },
      {
       "rank": 9,
-      "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewin",
-      "asin": "B0DC91H3JK",
-      "price": 154.99,
-      "rating": 4.3,
-      "reviews": 10657
-     },
-     {
-      "rank": 10,
       "title": "Blue Buffalo Health Bars Pumpkin & Cinnamon Dog Biscuits, 16 oz | Oven-Baked, Cr",
       "asin": "B003P9XG68",
       "price": 4.98,
       "rating": 4.7,
-      "reviews": 10615
+      "reviews": 10618
+     },
+     {
+      "rank": 10,
+      "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewin",
+      "asin": "B0DC91H3JK",
+      "price": 154.99,
+      "rating": 4.3,
+      "reviews": 10693
      },
      {
       "rank": 11,
@@ -99,15 +99,15 @@
       "asin": "B07NHL31CC",
       "price": 9.99,
       "rating": 4.7,
-      "reviews": 73381
+      "reviews": 73433
      },
      {
       "rank": 12,
-      "title": "Vital Essentials Freeze Dried Dog Treats, Beef Liver, 2.1 oz Bag | Single Ingred",
-      "asin": "B0BWBNT8JX",
-      "price": 5.99,
-      "rating": 4.6,
-      "reviews": 9647
+      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 30 lb | Real Ch",
+      "asin": "B0009YWKUA",
+      "price": 67.97,
+      "rating": 4.7,
+      "reviews": 30134
      },
      {
       "rank": 13,
@@ -115,15 +115,15 @@
       "asin": "B0C15N2QB5",
       "price": 14.99,
       "rating": 4.5,
-      "reviews": 3482
+      "reviews": 3485
      },
      {
       "rank": 14,
-      "title": "Benebone Wishbone Dog Chew Toy for Aggressive Chewers, Real Bacon, Medium | Dura",
-      "asin": "B00CPDWT2M",
-      "price": 12.78,
-      "rating": 4.5,
-      "reviews": 111066
+      "title": "Vital Essentials Freeze Dried Dog Treats, Beef Liver, 2.1 oz Bag | Single Ingred",
+      "asin": "B0BWBNT8JX",
+      "price": 5.99,
+      "rating": 4.6,
+      "reviews": 9666
      },
      {
       "rank": 15,
@@ -131,7 +131,7 @@
       "asin": "B0018CLXTG",
       "price": 14.98,
       "rating": 4.8,
-      "reviews": 84569
+      "reviews": 84608
      },
      {
       "rank": 16,
@@ -139,23 +139,23 @@
       "asin": "B07C22NTL4",
       "price": 17.7,
       "rating": 4.6,
-      "reviews": 49808
+      "reviews": 49813
      },
      {
       "rank": 17,
+      "title": "Benebone Wishbone Dog Chew Toy for Aggressive Chewers, Real Bacon, Medium | Dura",
+      "asin": "B00CPDWT2M",
+      "price": 12.78,
+      "rating": 4.5,
+      "reviews": 111086
+     },
+     {
+      "rank": 18,
       "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-Recomm",
       "asin": "B07S2TDDCK",
       "price": 19.96,
       "rating": 4.8,
-      "reviews": 23103
-     },
-     {
-      "rank": 18,
-      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chi",
-      "asin": "B09K8YYVWV",
-      "price": 14.97,
-      "rating": 4.7,
-      "reviews": 30125
+      "reviews": 23112
      },
      {
       "rank": 19,
@@ -163,7 +163,7 @@
       "asin": "B000KAHPZ8",
       "price": 17.96,
       "rating": 4.8,
-      "reviews": 76000
+      "reviews": 76016
      },
      {
       "rank": 20,
@@ -171,7 +171,7 @@
       "asin": "B089LLHMQL",
       "price": 18.5,
       "rating": 4.5,
-      "reviews": 42825
+      "reviews": 42852
      }
     ]
    },
@@ -185,23 +185,23 @@
       "asin": "B0CP9Z56SW",
       "price": null,
       "rating": 4.7,
-      "reviews": 210091
+      "reviews": 210655
      },
      {
       "rank": 2,
+      "title": "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean | Stainles",
+      "asin": "B0DF472VMZ",
+      "price": 24.99,
+      "rating": 4.6,
+      "reviews": 17540
+     },
+     {
+      "rank": 3,
       "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spou",
       "asin": "B0BZYCJK89",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 151465
-     },
-     {
-      "rank": 3,
-      "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced C",
-      "asin": "B0DF472VMZ",
-      "price": 24.98,
-      "rating": 4.6,
-      "reviews": 17363
+      "reviews": 152357
      },
      {
       "rank": 4,
@@ -209,111 +209,111 @@
       "asin": "B0H4WB5B3G",
       "price": 26.99,
       "rating": 4.6,
-      "reviews": 22920
+      "reviews": 23070
      },
      {
       "rank": 5,
-      "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
-      "asin": "B0FH6YL3XC",
-      "price": 24.98,
-      "rating": 4.5,
-      "reviews": 4152
+      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
+      "asin": "B00S93EQUK",
+      "price": 15.98,
+      "rating": 4.8,
+      "reviews": 94243
      },
      {
       "rank": 6,
-      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
-      "asin": "B00S93EQUK",
-      "price": 14.97,
-      "rating": 4.8,
-      "reviews": 94183
+      "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Mu",
+      "asin": "B0764HS4SL",
+      "price": 29.99,
+      "rating": 4.5,
+      "reviews": 123140
      },
      {
       "rank": 7,
-      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz | Personal",
-      "asin": "B09BDG5RP3",
-      "price": 29.99,
-      "rating": 4.6,
-      "reviews": 14226
-     },
-     {
-      "rank": 8,
-      "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Mu",
-      "asin": "B0764HS4SL",
-      "price": 24.99,
-      "rating": 4.5,
-      "reviews": 123086
-     },
-     {
-      "rank": 9,
-      "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Black | Built-In Straw & Hand",
-      "asin": "B0DCDGYCPS",
-      "price": 27.0,
-      "rating": 4.7,
-      "reviews": 23263
-     },
-     {
-      "rank": 10,
-      "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusabl",
-      "asin": "B0D3ZBFMW6",
-      "price": 79.0,
-      "rating": 4.6,
-      "reviews": 17005
-     },
-     {
-      "rank": 11,
       "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, ",
       "asin": "B003OAJGJO",
       "price": 31.99,
       "rating": 4.6,
-      "reviews": 63742
+      "reviews": 63783
      },
      {
-      "rank": 12,
-      "title": "Sok It JavaSok Iced Coffee & Cold Soda Insulated Neoprene Cup Sleeve (Like Fine ",
-      "asin": "B0BYB99QZQ",
-      "price": 16.99,
+      "rank": 8,
+      "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In St",
+      "asin": "B0H1YJ7D42",
+      "price": 29.97,
+      "rating": 4.7,
+      "reviews": 23395
+     },
+     {
+      "rank": 9,
+      "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
+      "asin": "B0FH6YL3XC",
+      "price": 24.99,
+      "rating": 4.5,
+      "reviews": 4183
+     },
+     {
+      "rank": 10,
+      "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Brig",
+      "asin": "B0GVM8N2CK",
+      "price": 9.97,
       "rating": 4.8,
-      "reviews": 15190
+      "reviews": 3925
      },
      {
-      "rank": 13,
-      "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
-      "asin": "B0G67239QQ",
-      "price": 28.0,
-      "rating": 4.8,
-      "reviews": 184844
-     },
-     {
-      "rank": 14,
+      "rank": 11,
       "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare Function, Ide",
       "asin": "B0113UZJE2",
       "price": 9.99,
       "rating": 4.6,
-      "reviews": 179151
+      "reviews": 179232
+     },
+     {
+      "rank": 12,
+      "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusabl",
+      "asin": "B0D3ZBFMW6",
+      "price": 79.0,
+      "rating": 4.6,
+      "reviews": 17127
+     },
+     {
+      "rank": 13,
+      "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | T",
+      "asin": "B0DR9PMK1W",
+      "price": 34.99,
+      "rating": 4.7,
+      "reviews": 21540
+     },
+     {
+      "rank": 14,
+      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal",
+      "asin": "B09BDGQYW5",
+      "price": 29.99,
+      "rating": 4.6,
+      "reviews": 14257
      },
      {
       "rank": 15,
-      "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | T",
-      "asin": "B0DR9PMK1W",
-      "price": 35.0,
-      "rating": 4.7,
-      "reviews": 21362
-     },
-     {
-      "rank": 16,
       "title": "bella Fits-anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk | Ext",
       "asin": "B0CYJBB2JQ",
       "price": 24.98,
       "rating": 4.2,
-      "reviews": 24521
+      "reviews": 24646
+     },
+     {
+      "rank": 16,
+      "title": "Christmas Cheesecloth Table Runner Burgundy Red Wedding Birthday Home Decor | Ru",
+      "asin": "B0B2P1126K",
+      "price": 7.99,
+      "rating": 4.7,
+      "reviews": 8503
      },
      {
       "rank": 17,
-      "title": "Whiskey Smoker Kit with Torch - 6 Flavors Wood Chips, 2 Glasses, 2 Ice Ball Mold",
-      "asin": "B0BJV68C17",
-      "price": 50.99,
-      "rating": 4.6,
-      "reviews": 7411
+      "title": "Amazon Basics Digital Kitchen Scale with LCD Display, Tare Function, Multiple Un",
+      "asin": "B06X9NQ8GX",
+      "price": 8.6,
+      "rating": 4.7,
+      "reviews": 121373
      },
      {
       "rank": 18,
@@ -321,23 +321,23 @@
       "asin": "B0CPLVLFK2",
       "price": 35.99,
       "rating": 4.5,
-      "reviews": 8890
+      "reviews": 8932
      },
      {
       "rank": 19,
-      "title": "Dash Fresh Pop Popcorn Maker, Electric Hot Air Popper, 16-Cup, Aqua | Popcorn Ma",
-      "asin": "B07NWCTXHH",
-      "price": 24.99,
+      "title": "CHEF iQ Sense | Smart Wireless Meat Thermometer | Ultra-Thin Probe | WiFi Unlimi",
+      "asin": "B0DZF2ZM19",
+      "price": 59.99,
       "rating": 4.2,
-      "reviews": 36601
+      "reviews": 2399
      },
      {
       "rank": 20,
-      "title": "Christmas Cheesecloth Table Runner Burgundy Red Wedding Birthday Home Decor | Ru",
-      "asin": "B0B2P1126K",
-      "price": 6.99,
-      "rating": 4.7,
-      "reviews": 8464
+      "title": "Whiskey Smoker Kit with Torch - 6 Flavors Wood Chips, 2 Glasses, 2 Ice Ball Mold",
+      "asin": "B0BJV68C17",
+      "price": 49.99,
+      "rating": 4.6,
+      "reviews": 7462
      }
     ]
    },
@@ -517,7 +517,7 @@
       "asin": "B0C3ZTKRGX",
       "price": 19.99,
       "rating": 4.6,
-      "reviews": 14365
+      "reviews": 14398
      },
      {
       "rank": 2,
@@ -525,7 +525,7 @@
       "asin": "B0FFTP9BNY",
       "price": 34.99,
       "rating": 4.6,
-      "reviews": 151812
+      "reviews": 152357
      },
      {
       "rank": 3,
@@ -533,7 +533,7 @@
       "asin": "B0DDL1FC2J",
       "price": 13.99,
       "rating": 4.3,
-      "reviews": 19124
+      "reviews": 19155
      },
      {
       "rank": 4,
@@ -541,23 +541,23 @@
       "asin": "B0GPSKQN1D",
       "price": 34.99,
       "rating": 4.6,
-      "reviews": 15961
+      "reviews": 16069
      },
      {
       "rank": 5,
+      "title": "BEYYON Hand Warmers Rechargeable - Electric Hand Warmer Rechargeable 2 Pack, LED",
+      "asin": "B0DCFMYLYD",
+      "price": 19.99,
+      "rating": 4.4,
+      "reviews": 1179
+     },
+     {
+      "rank": 6,
       "title": "Hand Warmers Rechargeable 2 Pack, Smart Chips Electric Hand Warmers, 20Hrs Long ",
       "asin": "B0CG65PYBV",
       "price": 25.99,
       "rating": 4.6,
-      "reviews": 9996
-     },
-     {
-      "rank": 6,
-      "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ult",
-      "asin": "B07S1BNNYD",
-      "price": 9.99,
-      "rating": 4.6,
-      "reviews": 27819
+      "reviews": 10025
      },
      {
       "rank": 7,
@@ -565,31 +565,31 @@
       "asin": "B0BZ8MB4KM",
       "price": 29.99,
       "rating": 4.1,
-      "reviews": 12870
+      "reviews": 12908
      },
      {
       "rank": 8,
+      "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ult",
+      "asin": "B07S1BNNYD",
+      "price": 14.99,
+      "rating": 4.6,
+      "reviews": 27848
+     },
+     {
+      "rank": 9,
       "title": "Callaway Golf Supersoft Golf Balls",
       "asin": "B0DHT5XZR1",
       "price": 19.59,
       "rating": 4.8,
-      "reviews": 8735
-     },
-     {
-      "rank": 9,
-      "title": "BEYYON Hand Warmers Rechargeable - Electric Hand Warmer Rechargeable 2 Pack, LED",
-      "asin": "B0DCFMYLYD",
-      "price": 19.99,
-      "rating": 4.4,
-      "reviews": 1169
+      "reviews": 8767
      },
      {
       "rank": 10,
-      "title": "Hotdot Rechargeable Hand Warmers 2 Pack, Temperature & Battery Display, 4 Heat L",
-      "asin": "B0FNNCKC3J",
-      "price": 17.98,
-      "rating": 4.5,
-      "reviews": 8059
+      "title": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "asin": "B01LR5RG08",
+      "price": 8.5,
+      "rating": 4.8,
+      "reviews": 13693
      },
      {
       "rank": 11,
@@ -597,79 +597,79 @@
       "asin": "B0DPN7QZ9R",
       "price": 52.99,
       "rating": 4.8,
-      "reviews": 1745
+      "reviews": 1754
      },
      {
       "rank": 12,
-      "title": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
-      "asin": "B01LR5S6HK",
-      "price": 26.09,
-      "rating": 4.8,
-      "reviews": 16054
+      "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Black | Triple wall",
+      "asin": "B0D523L7YN",
+      "price": 34.99,
+      "rating": 4.6,
+      "reviews": 7860
      },
      {
       "rank": 13,
       "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Night Watch | 2-in-1 Sip o",
       "asin": "B0GWCWCR65",
-      "price": 39.92,
+      "price": 39.99,
       "rating": 4.8,
-      "reviews": 1787
+      "reviews": 1834
      },
      {
       "rank": 14,
-      "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Black | Triple wall",
-      "asin": "B0D523L7YN",
-      "price": 34.99,
-      "rating": 4.6,
-      "reviews": 7827
+      "title": "HotHands Hand Warmers Bulk Pack, 40 Pairs - America's Favorite Warmer",
+      "asin": "B0007ZF4OA",
+      "price": 27.38,
+      "rating": 4.8,
+      "reviews": 53057
      },
      {
       "rank": 15,
-      "title": "HotHands Hand Warmers Value Pack, 10 Pairs - America's Favorite Warmer",
-      "asin": "B00D7H9LIA",
-      "price": 7.48,
-      "rating": 4.8,
-      "reviews": 20889
-     },
-     {
-      "rank": 16,
-      "title": "LHKNL Headlamp Flashlight, Lumen Bright Head Lamps LED Rechargeable Camping | Ul",
-      "asin": "B08D66HCXW",
-      "price": 17.99,
-      "rating": 4.5,
-      "reviews": 38848
-     },
-     {
-      "rank": 17,
-      "title": "Boomerang for Kids - It Really Does Fly Back - Fun & Easy to Use Gifts for Boys ",
-      "asin": "B08C81Y6DG",
-      "price": 12.94,
-      "rating": 4.2,
-      "reviews": 5857
-     },
-     {
-      "rank": 18,
-      "title": "Alvada Warm Thermal Wool Socks for Winter Moisture Wicking and Breathable Cozy B",
-      "asin": "B0929CZSL2",
-      "price": 9.99,
-      "rating": 4.6,
-      "reviews": 10261
-     },
-     {
-      "rank": 19,
       "title": "Weighted Running Vest, 6/8/10/12/15/18/20/24/30LB for Men Women | Reflective Str",
       "asin": "B0FG7WXNP3",
       "price": 14.99,
       "rating": 4.6,
-      "reviews": 5249
+      "reviews": 5281
+     },
+     {
+      "rank": 16,
+      "title": "HotHands Hand Warmers Value Pack, 10 Pairs - America's Favorite Warmer",
+      "asin": "B00D7H9LIA",
+      "price": 7.48,
+      "rating": 4.8,
+      "reviews": 20914
+     },
+     {
+      "rank": 17,
+      "title": "LHKNL Headlamp Flashlight, Lumen Bright Head Lamps LED Rechargeable Camping | Ul",
+      "asin": "B08D66HCXW",
+      "price": 17.99,
+      "rating": 4.5,
+      "reviews": 38922
+     },
+     {
+      "rank": 18,
+      "title": "Hotdot Rechargeable Hand Warmers 2 Pack, Temperature & Battery Display, 4 Heat L",
+      "asin": "B0FNNCKC3J",
+      "price": 17.99,
+      "rating": 4.5,
+      "reviews": 8062
+     },
+     {
+      "rank": 19,
+      "title": "Hand Warmers - Up to 11 Hours of Heat, Super Long Lasting - Easy, All Natural - ",
+      "asin": "B0HHB2J95F",
+      "price": 19.99,
+      "rating": 4.5,
+      "reviews": 5268
      },
      {
       "rank": 20,
-      "title": "HotHands Hand Warmers Bulk Pack, 40 Pairs - America's Favorite Warmer",
-      "asin": "B0007ZF4OA",
-      "price": 25.6,
+      "title": "HotHands Variety Pack - America's Favorite Warmer | Air-Activated, Long-Lasting,",
+      "asin": "B004R1J464",
+      "price": 11.99,
       "rating": 4.8,
-      "reviews": 53033
+      "reviews": 12847
      }
     ]
    }
