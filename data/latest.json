@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24 04:42",
- "generatedDate": "2026-12-24",
+ "generatedAt": "2026-12-25 04:25",
+ "generatedDate": "2026-12-25",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-24",
-  "fetchedAt": "2026-12-24 04:42",
+  "date": "2026-12-25",
+  "fetchedAt": "2026-12-25 04:25",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -185,7 +185,7 @@
       "asin": "B0CP9Z56SW",
       "price": null,
       "rating": 4.7,
-      "reviews": 210655
+      "reviews": 210874
      },
      {
       "rank": 2,
@@ -193,15 +193,15 @@
       "asin": "B0DF472VMZ",
       "price": 24.99,
       "rating": 4.6,
-      "reviews": 17540
+      "reviews": 17603
      },
      {
       "rank": 3,
-      "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spou",
-      "asin": "B0BZYCJK89",
-      "price": 29.99,
+      "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Dreamy Field | 2-in-1 Sip or Sw",
+      "asin": "B0C59BYVTQ",
+      "price": 29.98,
       "rating": 4.6,
-      "reviews": 152357
+      "reviews": 152719
      },
      {
       "rank": 4,
@@ -209,7 +209,7 @@
       "asin": "B0H4WB5B3G",
       "price": 26.99,
       "rating": 4.6,
-      "reviews": 23070
+      "reviews": 23124
      },
      {
       "rank": 5,
@@ -217,7 +217,7 @@
       "asin": "B00S93EQUK",
       "price": 15.98,
       "rating": 4.8,
-      "reviews": 94243
+      "reviews": 94277
      },
      {
       "rank": 6,
@@ -225,7 +225,7 @@
       "asin": "B0764HS4SL",
       "price": 29.99,
       "rating": 4.5,
-      "reviews": 123140
+      "reviews": 123157
      },
      {
       "rank": 7,
@@ -233,111 +233,111 @@
       "asin": "B003OAJGJO",
       "price": 31.99,
       "rating": 4.6,
-      "reviews": 63783
+      "reviews": 63814
      },
      {
       "rank": 8,
       "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In St",
       "asin": "B0H1YJ7D42",
-      "price": 29.97,
+      "price": 24.0,
       "rating": 4.7,
-      "reviews": 23395
+      "reviews": 23436
      },
      {
       "rank": 9,
-      "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
-      "asin": "B0FH6YL3XC",
-      "price": 24.99,
-      "rating": 4.5,
-      "reviews": 4183
-     },
-     {
-      "rank": 10,
       "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Brig",
       "asin": "B0GVM8N2CK",
       "price": 9.97,
       "rating": 4.8,
-      "reviews": 3925
+      "reviews": 3947
      },
      {
-      "rank": 11,
+      "rank": 10,
       "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare Function, Ide",
       "asin": "B0113UZJE2",
       "price": 9.99,
       "rating": 4.6,
-      "reviews": 179232
+      "reviews": 179269
+     },
+     {
+      "rank": 11,
+      "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusabl",
+      "asin": "B0D3ZBFMW6",
+      "price": 81.0,
+      "rating": 4.6,
+      "reviews": 17169
      },
      {
       "rank": 12,
-      "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusabl",
-      "asin": "B0D3ZBFMW6",
-      "price": 79.0,
-      "rating": 4.6,
-      "reviews": 17127
-     },
-     {
-      "rank": 13,
       "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | T",
       "asin": "B0DR9PMK1W",
       "price": 34.99,
       "rating": 4.7,
-      "reviews": 21540
+      "reviews": 21582
+     },
+     {
+      "rank": 13,
+      "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storag",
+      "asin": "B0FH6YL3XC",
+      "price": 24.99,
+      "rating": 4.5,
+      "reviews": 4204
      },
      {
       "rank": 14,
-      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal",
-      "asin": "B09BDGQYW5",
-      "price": 29.99,
-      "rating": 4.6,
-      "reviews": 14257
-     },
-     {
-      "rank": 15,
-      "title": "bella Fits-anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk | Ext",
-      "asin": "B0CYJBB2JQ",
-      "price": 24.98,
-      "rating": 4.2,
-      "reviews": 24646
-     },
-     {
-      "rank": 16,
-      "title": "Christmas Cheesecloth Table Runner Burgundy Red Wedding Birthday Home Decor | Ru",
-      "asin": "B0B2P1126K",
-      "price": 7.99,
-      "rating": 4.7,
-      "reviews": 8503
-     },
-     {
-      "rank": 17,
       "title": "Amazon Basics Digital Kitchen Scale with LCD Display, Tare Function, Multiple Un",
       "asin": "B06X9NQ8GX",
       "price": 8.6,
       "rating": 4.7,
-      "reviews": 121373
+      "reviews": 121420
      },
      {
-      "rank": 18,
+      "rank": 15,
+      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal",
+      "asin": "B09BDGQYW5",
+      "price": 29.99,
+      "rating": 4.6,
+      "reviews": 14272
+     },
+     {
+      "rank": 16,
+      "title": "bella Fits-anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk | Ext",
+      "asin": "B0CYJBB2JQ",
+      "price": 24.98,
+      "rating": 4.2,
+      "reviews": 24721
+     },
+     {
+      "rank": 17,
       "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigg",
       "asin": "B0CPLVLFK2",
       "price": 35.99,
       "rating": 4.5,
-      "reviews": 8932
+      "reviews": 8952
+     },
+     {
+      "rank": 18,
+      "title": "Dash Rapid Egg Cooker, Hard Boiled & Poached, Black | Electric Egg Poacher, Boil",
+      "asin": "B0D3W6XGLR",
+      "price": 19.99,
+      "rating": 4.6,
+      "reviews": 4510
      },
      {
       "rank": 19,
       "title": "CHEF iQ Sense | Smart Wireless Meat Thermometer | Ultra-Thin Probe | WiFi Unlimi",
       "asin": "B0DZF2ZM19",
-      "price": 59.99,
+      "price": 59.98,
       "rating": 4.2,
-      "reviews": 2399
+      "reviews": 2404
      },
      {
       "rank": 20,
-      "title": "Whiskey Smoker Kit with Torch - 6 Flavors Wood Chips, 2 Glasses, 2 Ice Ball Mold",
-      "asin": "B0BJV68C17",
-      "price": 49.99,
-      "rating": 4.6,
-      "reviews": 7462
+      "title": "ChefAide 5 Pieces Silicone Spatulas Set, Heat Resistant Rubber Spatula | Food Gr",
+      "asin": "B0CHGFG64S",
+      "price": 8.99,
+      "rating": 4.7,
+      "reviews": 7195
      }
     ]
    },
