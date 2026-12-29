@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28 04:31",
- "generatedDate": "2026-12-28",
+ "generatedAt": "2026-12-29 05:44",
+ "generatedDate": "2026-12-29",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-28",
-  "fetchedAt": "2026-12-28 04:31",
+  "date": "2026-12-29",
+  "fetchedAt": "2026-12-29 05:44",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -351,15 +351,15 @@
       "asin": "B0CP9Z56SW",
       "price": null,
       "rating": 4.7,
-      "reviews": 211430
+      "reviews": 212003
      },
      {
       "rank": 2,
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Cer",
-      "asin": "B0H4WB5B3G",
-      "price": 26.99,
-      "rating": 4.6,
-      "reviews": 23249
+      "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet ",
+      "asin": "B00FXNABPI",
+      "price": 15.99,
+      "rating": 4.8,
+      "reviews": 241917
      },
      {
       "rank": 3,
@@ -367,143 +367,143 @@
       "asin": "B0BQR2BQYZ",
       "price": 6.29,
       "rating": 4.4,
-      "reviews": 47285
+      "reviews": 47401
      },
      {
       "rank": 4,
-      "title": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4 Piece Coz",
-      "asin": "B06X9PS779",
-      "price": 15.33,
-      "rating": 4.6,
-      "reviews": 19865
-     },
-     {
-      "rank": 5,
-      "title": "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel",
-      "asin": "B01M16WBW1",
-      "price": 24.99,
-      "rating": 4.5,
-      "reviews": 469147
-     },
-     {
-      "rank": 6,
-      "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Dreamy Field | 2-in-1 Sip or Sw",
-      "asin": "B0C59BYVTQ",
-      "price": 29.98,
-      "rating": 4.6,
-      "reviews": 153615
-     },
-     {
-      "rank": 7,
-      "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet ",
-      "asin": "B00FXNABPI",
-      "price": 14.23,
-      "rating": 4.8,
-      "reviews": 241719
-     },
-     {
-      "rank": 8,
-      "title": "Owala SmoothSip Slider Insulated Travel Coffee Cup 20 oz Vanilla Bean | Stainles",
-      "asin": "B0DF49ML4P",
-      "price": 29.98,
-      "rating": 4.6,
-      "reviews": 17744
-     },
-     {
-      "rank": 9,
-      "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock",
-      "asin": "B0BFC7WQ6R",
-      "price": 44.99,
-      "rating": 4.5,
-      "reviews": 48490
-     },
-     {
-      "rank": 10,
-      "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewin",
-      "asin": "B0DC91H3JK",
-      "price": 154.99,
-      "rating": 4.3,
-      "reviews": 10815
-     },
-     {
-      "rank": 11,
-      "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy t",
-      "asin": "B0C2C9NHZW",
-      "price": 29.76,
-      "rating": 4.4,
-      "reviews": 61170
-     },
-     {
-      "rank": 12,
       "title": "Handy Laundry Christmas Tree Storage Bag - Fits Up to 7.5 Ft Trees, Red | Waterp",
       "asin": "B00Q98YPBM",
       "price": 9.99,
       "rating": 4.5,
-      "reviews": 44848
+      "reviews": 44865
+     },
+     {
+      "rank": 5,
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Cer",
+      "asin": "B0H4WB5B3G",
+      "price": 26.99,
+      "rating": 4.6,
+      "reviews": 23404
+     },
+     {
+      "rank": 6,
+      "title": "Cosy Family 7.5 ft Christmas Tree Storage Bag - Durable Heavy Duty Extra Large A",
+      "asin": "B0DKJKQFDB",
+      "price": 9.99,
+      "rating": 4.7,
+      "reviews": 5332
+     },
+     {
+      "rank": 7,
+      "title": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4 Piece Coz",
+      "asin": "B06X9PS779",
+      "price": 15.33,
+      "rating": 4.6,
+      "reviews": 19875
+     },
+     {
+      "rank": 8,
+      "title": "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel",
+      "asin": "B01M16WBW1",
+      "price": 24.99,
+      "rating": 4.5,
+      "reviews": 469563
+     },
+     {
+      "rank": 9,
+      "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy t",
+      "asin": "B0C2C9NHZW",
+      "price": 29.76,
+      "rating": 4.4,
+      "reviews": 61277
+     },
+     {
+      "rank": 10,
+      "title": "2 Pack Tinsel Backdrop, 3.28 FT x 7.05 FT Birthday Party Decorations, Silver Par",
+      "asin": "B0DLNX2M6Z",
+      "price": 6.99,
+      "rating": 4.5,
+      "reviews": 7339
+     },
+     {
+      "rank": 11,
+      "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spou",
+      "asin": "B0BZYCJK89",
+      "price": 29.99,
+      "rating": 4.6,
+      "reviews": 154730
+     },
+     {
+      "rank": 12,
+      "title": "ZOBER Christmas Tree Storage Bag for Artificial Trees, Red | 7.5 Ft Christmas Tr",
+      "asin": "B01KKNFTPC",
+      "price": 12.99,
+      "rating": 4.5,
+      "reviews": 88032
      },
      {
       "rank": 13,
-      "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24",
-      "asin": "B0CTJGJL2T",
-      "price": 18.99,
-      "rating": 4.6,
-      "reviews": 13429
+      "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Wa",
+      "asin": "B08QRFZ6TH",
+      "price": 8.95,
+      "rating": 4.5,
+      "reviews": 104578
      },
      {
       "rank": 14,
       "title": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep ",
       "asin": "B0C1NNYJGB",
-      "price": 25.49,
+      "price": 29.99,
       "rating": 4.6,
-      "reviews": 31626
+      "reviews": 31784
      },
      {
       "rank": 15,
-      "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Wa",
-      "asin": "B08QRFZ6TH",
-      "price": 8.95,
-      "rating": 4.5,
-      "reviews": 104436
+      "title": "Owala SmoothSip Slider Insulated Travel Coffee Cup 20 oz Vanilla Bean | Stainles",
+      "asin": "B0DF49ML4P",
+      "price": 29.98,
+      "rating": 4.6,
+      "reviews": 17941
      },
      {
       "rank": 16,
-      "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 20",
-      "asin": "B0C6FCKQML",
-      "price": 39.99,
-      "rating": 4.6,
-      "reviews": 23362
+      "title": "BigFoot Clear Shower Curtain - 72x72 Odorless Plastic with Magnets, Washable Lon",
+      "asin": "B08CRPWQHB",
+      "price": 9.98,
+      "rating": 4.5,
+      "reviews": 61058
      },
      {
       "rank": 17,
-      "title": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour ",
-      "asin": "B0F3DQSZKT",
-      "price": 19.97,
-      "rating": 4.6,
-      "reviews": 2591
+      "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock",
+      "asin": "B0BFC7WQ6R",
+      "price": 44.99,
+      "rating": 4.5,
+      "reviews": 48567
      },
      {
       "rank": 18,
-      "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 S",
-      "asin": "B00S93EQUK",
-      "price": 15.98,
-      "rating": 4.8,
-      "reviews": 94359
+      "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewin",
+      "asin": "B0DC91H3JK",
+      "price": 154.99,
+      "rating": 4.3,
+      "reviews": 10909
      },
      {
       "rank": 19,
-      "title": "2 Pack Gold Tinsel Backdrop, 3.28 FT x 7.05 FT Metallic Fringe Curtain, Gold Col",
-      "asin": "B0DLNTNGJT",
-      "price": 6.99,
-      "rating": 4.5,
-      "reviews": 7281
+      "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare Function, Ide",
+      "asin": "B0113UZJE2",
+      "price": 9.99,
+      "rating": 4.6,
+      "reviews": 179448
      },
      {
       "rank": 20,
-      "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Brig",
-      "asin": "B0GVM8N2CK",
-      "price": 9.97,
-      "rating": 4.8,
-      "reviews": 3985
+      "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24",
+      "asin": "B0CTJGJL2T",
+      "price": 18.99,
+      "rating": 4.6,
+      "reviews": 13516
      }
     ]
    },
