@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30 04:45",
- "generatedDate": "2026-12-30",
+ "generatedAt": "2026-12-31 04:51",
+ "generatedDate": "2026-12-31",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-30",
-  "fetchedAt": "2026-12-30 04:45",
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31 04:51",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,7 +19,7 @@
       "asin": "B00MW8G62E",
       "price": 19.2,
       "rating": 4.4,
-      "reviews": 221264
+      "reviews": 221294
      },
      {
       "rank": 2,
@@ -27,7 +27,7 @@
       "asin": "B0009X29WK",
       "price": 22.99,
       "rating": 4.3,
-      "reviews": 98817
+      "reviews": 98841
      },
      {
       "rank": 3,
@@ -35,7 +35,7 @@
       "asin": "B00JN9IWNG",
       "price": 28.06,
       "rating": 4.7,
-      "reviews": 56327
+      "reviews": 56341
      },
      {
       "rank": 4,
@@ -43,7 +43,7 @@
       "asin": "B000VDR8LA",
       "price": 10.99,
       "rating": 4.6,
-      "reviews": 140142
+      "reviews": 140194
      },
      {
       "rank": 5,
@@ -51,7 +51,7 @@
       "asin": "B0B52D7BBD",
       "price": 10.0,
       "rating": 4.8,
-      "reviews": 14396
+      "reviews": 14414
      },
      {
       "rank": 6,
@@ -59,47 +59,47 @@
       "asin": "B01LNB6SA0",
       "price": 14.94,
       "rating": 4.8,
-      "reviews": 75070
+      "reviews": 75099
      },
      {
       "rank": 7,
-      "title": "Earth Rated Dog Poop Bags on Refill Rolls, 270 Bags, Lavender | Guaranteed Leak ",
-      "asin": "B00BSYR7K8",
-      "price": 14.99,
-      "rating": 4.8,
-      "reviews": 250425
-     },
-     {
-      "rank": 8,
-      "title": "Earth Rated Dog Wipes for Paws & Butt, Deodorizing, Unscented, 100ct | Hypoaller",
-      "asin": "B07NHL31CC",
-      "price": 9.99,
-      "rating": 4.7,
-      "reviews": 73722
-     },
-     {
-      "rank": 9,
       "title": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odo",
       "asin": "B089LLHMQL",
       "price": 14.39,
       "rating": 4.5,
-      "reviews": 42998
+      "reviews": 43020
+     },
+     {
+      "rank": 8,
+      "title": "Earth Rated Dog Poop Bags on Refill Rolls, 270 Bags, Lavender | Guaranteed Leak ",
+      "asin": "B00BSYR7K8",
+      "price": 14.99,
+      "rating": 4.8,
+      "reviews": 250481
+     },
+     {
+      "rank": 9,
+      "title": "Earth Rated Dog Wipes for Paws & Butt, Deodorizing, Unscented, 100ct | Hypoaller",
+      "asin": "B07NHL31CC",
+      "price": 9.99,
+      "rating": 4.7,
+      "reviews": 73774
      },
      {
       "rank": 10,
-      "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Fr",
-      "asin": "B09BBL8T4Z",
-      "price": 5.99,
-      "rating": 4.3,
-      "reviews": 92282
-     },
-     {
-      "rank": 11,
       "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
       "asin": "B07C22NTL4",
       "price": 17.7,
       "rating": 4.6,
-      "reviews": 49881
+      "reviews": 49887
+     },
+     {
+      "rank": 11,
+      "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Fr",
+      "asin": "B09BBL8T4Z",
+      "price": 5.99,
+      "rating": 4.3,
+      "reviews": 92355
      },
      {
       "rank": 12,
@@ -107,7 +107,7 @@
       "asin": "B09K8YYVWV",
       "price": 14.97,
       "rating": 4.7,
-      "reviews": 30200
+      "reviews": 30204
      },
      {
       "rank": 13,
@@ -115,7 +115,7 @@
       "asin": "B07S2TDDCK",
       "price": 19.96,
       "rating": 4.8,
-      "reviews": 23147
+      "reviews": 23155
      },
      {
       "rank": 14,
@@ -123,15 +123,15 @@
       "asin": "B00NABTC8M",
       "price": 10.05,
       "rating": 4.8,
-      "reviews": 249018
+      "reviews": 249087
      },
      {
       "rank": 15,
-      "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | For",
-      "asin": "B001650NNW",
-      "price": 30.99,
+      "title": "Purina ONE Lamb and Rice Formula Dry Dog Food for Digestive Support | Dog food w",
+      "asin": "B009IOCCD2",
+      "price": 48.98,
       "rating": 4.7,
-      "reviews": 50798
+      "reviews": 24324
      },
      {
       "rank": 16,
@@ -139,23 +139,23 @@
       "asin": "B001QCKS4O",
       "price": 74.48,
       "rating": 4.6,
-      "reviews": 16718
+      "reviews": 16720
      },
      {
       "rank": 17,
+      "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | For",
+      "asin": "B001650NNW",
+      "price": 30.99,
+      "rating": 4.7,
+      "reviews": 50819
+     },
+     {
+      "rank": 18,
       "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1",
       "asin": "B000R4H2MI",
       "price": 17.46,
       "rating": 4.7,
-      "reviews": 27880
-     },
-     {
-      "rank": 18,
-      "title": "Purina ONE Lamb and Rice Formula Dry Dog Food for Digestive Support | Dog food w",
-      "asin": "B009IOCCD2",
-      "price": 48.98,
-      "rating": 4.7,
-      "reviews": 24305
+      "reviews": 27897
      },
      {
       "rank": 19,
@@ -163,7 +163,7 @@
       "asin": "B003P9XG68",
       "price": 4.98,
       "rating": 4.7,
-      "reviews": 10657
+      "reviews": 10664
      },
      {
       "rank": 20,
@@ -171,7 +171,7 @@
       "asin": "B0018CLXTG",
       "price": 14.98,
       "rating": 4.8,
-      "reviews": 84802
+      "reviews": 84838
      }
     ]
    },
@@ -351,15 +351,15 @@
       "asin": "B0DKJKQFDB",
       "price": 9.99,
       "rating": 4.7,
-      "reviews": 5345
+      "reviews": 5360
      },
      {
       "rank": 2,
-      "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet ",
+      "title": "Amazon Basics Slim Velvet Non-Slip Suit Clothes Hangers, 30-Pack | Space Saving,",
       "asin": "B00FXNABPI",
       "price": 15.99,
       "rating": 4.8,
-      "reviews": 242016
+      "reviews": 242133
      },
      {
       "rank": 3,
@@ -367,7 +367,7 @@
       "asin": "B0BQR2BQYZ",
       "price": 6.29,
       "rating": 4.4,
-      "reviews": 47733
+      "reviews": 47869
      },
      {
       "rank": 4,
@@ -375,23 +375,23 @@
       "asin": "B0CP9Z56SW",
       "price": null,
       "rating": 4.7,
-      "reviews": 212263
+      "reviews": 212460
      },
      {
       "rank": 5,
-      "title": "ZATAYE 2 Pack Black Foil Curtain Backdrop Birthday Party Decorations | Black, Me",
-      "asin": "B0DLNKN7Q1",
-      "price": 6.99,
-      "rating": 4.5,
-      "reviews": 7350
+      "title": "Amazon Basics Lightweight Super Soft Easy Care Wrinkle Free Microfiber 3 Piece B",
+      "asin": "B00Q7OAW1U",
+      "price": 11.93,
+      "rating": 4.7,
+      "reviews": 15115
      },
      {
       "rank": 6,
-      "title": "Amazon Basics Lightweight Super Soft Easy Care Wrinkle Free Microfiber 3 Piece B",
-      "asin": "B00Q7OAW1U",
-      "price": 11.49,
-      "rating": 4.7,
-      "reviews": 15106
+      "title": "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel",
+      "asin": "B01M16WBW1",
+      "price": 24.99,
+      "rating": 4.5,
+      "reviews": 470103
      },
      {
       "rank": 7,
@@ -399,55 +399,55 @@
       "asin": "B0H4WB5B3G",
       "price": 26.99,
       "rating": 4.6,
-      "reviews": 23501
+      "reviews": 23628
      },
      {
       "rank": 8,
-      "title": "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel",
-      "asin": "B01M16WBW1",
-      "price": 24.99,
-      "rating": 4.5,
-      "reviews": 469822
-     },
-     {
-      "rank": 9,
-      "title": "Handy Laundry Christmas Tree Storage Bag - Fits Up to 7.5 Ft Trees, Red | Waterp",
-      "asin": "B00Q98YPBM",
-      "price": 11.99,
-      "rating": 4.5,
-      "reviews": 44870
-     },
-     {
-      "rank": 10,
       "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy t",
       "asin": "B0C2C9NHZW",
       "price": 29.76,
       "rating": 4.4,
-      "reviews": 61353
+      "reviews": 61435
      },
      {
-      "rank": 11,
-      "title": "ZOBER Christmas Tree Storage Bag for Artificial Trees, Red | 7.5 Ft Christmas Tr",
-      "asin": "B01KKNFTPC",
-      "price": 9.99,
+      "rank": 9,
+      "title": "ZATAYE 2 Pack Black Foil Curtain Backdrop Birthday Party Decorations | Black, Me",
+      "asin": "B0DLNKN7Q1",
+      "price": 6.99,
       "rating": 4.5,
-      "reviews": 88039
+      "reviews": 7366
      },
      {
-      "rank": 12,
+      "rank": 10,
       "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Wa",
       "asin": "B08QRFZ6TH",
       "price": 8.95,
       "rating": 4.5,
-      "reviews": 104653
+      "reviews": 104746
      },
      {
-      "rank": 13,
+      "rank": 11,
       "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spou",
       "asin": "B0BZYCJK89",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 155204
+      "reviews": 155659
+     },
+     {
+      "rank": 12,
+      "title": "ZOBER Christmas Tree Storage Bag for Artificial Trees, Red | 7.5 Ft Christmas Tr",
+      "asin": "B01KKNFTPC",
+      "price": 9.99,
+      "rating": 4.5,
+      "reviews": 88041
+     },
+     {
+      "rank": 13,
+      "title": "2027 Happy New Year Party Decorations Set, Black Gold Happy New Year Banner, 202",
+      "asin": "B0CRDF56S7",
+      "price": 9.99,
+      "rating": 4.8,
+      "reviews": 48
      },
      {
       "rank": 14,
@@ -455,23 +455,23 @@
       "asin": "B0C1NNYJGB",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 31902
+      "reviews": 32045
      },
      {
       "rank": 15,
-      "title": "2 Pack Silver Foil Curtain Party Streamers Metallic Tinsel Foil Fringe Photo Boo",
-      "asin": "B0BWR49R77",
-      "price": 7.99,
-      "rating": 4.4,
-      "reviews": 13277
-     },
-     {
-      "rank": 16,
       "title": "BigFoot Clear Shower Curtain - 72x72 Odorless Plastic with Magnets, Washable Lon",
       "asin": "B08CRPWQHB",
       "price": 9.98,
       "rating": 4.5,
-      "reviews": 61101
+      "reviews": 61151
+     },
+     {
+      "rank": 16,
+      "title": "Famoby 2027 Happy New Year Decorations Kit, Happy New Year Banner, 2027 Foil Bal",
+      "asin": "B01LAXZ44M",
+      "price": 9.99,
+      "rating": 4.7,
+      "reviews": 442
      },
      {
       "rank": 17,
@@ -479,31 +479,31 @@
       "asin": "B0DF49ML4P",
       "price": 29.98,
       "rating": 4.6,
-      "reviews": 18041
+      "reviews": 18127
      },
      {
       "rank": 18,
-      "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare Function, Ide",
-      "asin": "B0113UZJE2",
-      "price": 9.99,
-      "rating": 4.6,
-      "reviews": 179503
+      "title": "Handy Laundry Christmas Tree Storage Bag - Fits Up to 7.5 Ft Trees, Red | Waterp",
+      "asin": "B00Q98YPBM",
+      "price": 11.99,
+      "rating": 4.5,
+      "reviews": 44879
      },
      {
       "rank": 19,
-      "title": "Voircoloria Gold Foil Fringe Backdrop Curtains, 3.3x8.2ft, 3 Pack | Tinsel Strea",
-      "asin": "B0BYF11VRQ",
-      "price": 8.99,
+      "title": "2 Pack Silver Foil Curtain Party Streamers Metallic Tinsel Foil Fringe Photo Boo",
+      "asin": "B0BWR49R77",
+      "price": 5.99,
       "rating": 4.4,
-      "reviews": 4905
+      "reviews": 13301
      },
      {
       "rank": 20,
-      "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 20",
-      "asin": "B0C6FCKQML",
-      "price": 39.99,
-      "rating": 4.6,
-      "reviews": 23612
+      "title": "Astercook Cooking Spoon, 2 Pack, Nonstick Safe Silicone Spoonula Spatula | Long ",
+      "asin": "B0GWCGDW49",
+      "price": 14.99,
+      "rating": 4.8,
+      "reviews": 1318
      }
     ]
    },
