@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31 04:51",
- "generatedDate": "2026-12-31",
+ "generatedAt": "2027-01-01 05:08",
+ "generatedDate": "2027-01-01",
  "douyin": null,
  "amazon": {
-  "date": "2026-12-31",
-  "fetchedAt": "2026-12-31 04:51",
+  "date": "2027-01-01",
+  "fetchedAt": "2027-01-01 05:08",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,7 +19,7 @@
       "asin": "B00MW8G62E",
       "price": 19.2,
       "rating": 4.4,
-      "reviews": 221294
+      "reviews": 221307
      },
      {
       "rank": 2,
@@ -27,7 +27,7 @@
       "asin": "B0009X29WK",
       "price": 22.99,
       "rating": 4.3,
-      "reviews": 98841
+      "reviews": 98869
      },
      {
       "rank": 3,
@@ -35,7 +35,7 @@
       "asin": "B00JN9IWNG",
       "price": 28.06,
       "rating": 4.7,
-      "reviews": 56341
+      "reviews": 56357
      },
      {
       "rank": 4,
@@ -43,7 +43,7 @@
       "asin": "B000VDR8LA",
       "price": 10.99,
       "rating": 4.6,
-      "reviews": 140194
+      "reviews": 140235
      },
      {
       "rank": 5,
@@ -51,7 +51,7 @@
       "asin": "B0B52D7BBD",
       "price": 10.0,
       "rating": 4.8,
-      "reviews": 14414
+      "reviews": 14426
      },
      {
       "rank": 6,
@@ -59,7 +59,7 @@
       "asin": "B01LNB6SA0",
       "price": 14.94,
       "rating": 4.8,
-      "reviews": 75099
+      "reviews": 75129
      },
      {
       "rank": 7,
@@ -67,7 +67,7 @@
       "asin": "B089LLHMQL",
       "price": 14.39,
       "rating": 4.5,
-      "reviews": 43020
+      "reviews": 43041
      },
      {
       "rank": 8,
@@ -75,7 +75,7 @@
       "asin": "B00BSYR7K8",
       "price": 14.99,
       "rating": 4.8,
-      "reviews": 250481
+      "reviews": 250526
      },
      {
       "rank": 9,
@@ -83,10 +83,18 @@
       "asin": "B07NHL31CC",
       "price": 9.99,
       "rating": 4.7,
-      "reviews": 73774
+      "reviews": 73836
      },
      {
       "rank": 10,
+      "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Fr",
+      "asin": "B09BBL8T4Z",
+      "price": 5.99,
+      "rating": 4.3,
+      "reviews": 92424
+     },
+     {
+      "rank": 11,
       "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
       "asin": "B07C22NTL4",
       "price": 17.7,
@@ -94,28 +102,20 @@
       "reviews": 49887
      },
      {
-      "rank": 11,
-      "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Fr",
-      "asin": "B09BBL8T4Z",
-      "price": 5.99,
-      "rating": 4.3,
-      "reviews": 92355
-     },
-     {
       "rank": 12,
-      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chi",
-      "asin": "B09K8YYVWV",
-      "price": 14.97,
-      "rating": 4.7,
-      "reviews": 30204
-     },
-     {
-      "rank": 13,
       "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-Recomm",
       "asin": "B07S2TDDCK",
       "price": 19.96,
       "rating": 4.8,
-      "reviews": 23155
+      "reviews": 23162
+     },
+     {
+      "rank": 13,
+      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chi",
+      "asin": "B09K8YYVWV",
+      "price": 14.97,
+      "rating": 4.7,
+      "reviews": 30213
      },
      {
       "rank": 14,
@@ -123,7 +123,7 @@
       "asin": "B00NABTC8M",
       "price": 10.05,
       "rating": 4.8,
-      "reviews": 249087
+      "reviews": 249163
      },
      {
       "rank": 15,
@@ -131,7 +131,7 @@
       "asin": "B009IOCCD2",
       "price": 48.98,
       "rating": 4.7,
-      "reviews": 24324
+      "reviews": 24330
      },
      {
       "rank": 16,
@@ -139,23 +139,23 @@
       "asin": "B001QCKS4O",
       "price": 74.48,
       "rating": 4.6,
-      "reviews": 16720
+      "reviews": 16722
      },
      {
       "rank": 17,
+      "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
+      "asin": "B0018CLXTG",
+      "price": 14.98,
+      "rating": 4.8,
+      "reviews": 84865
+     },
+     {
+      "rank": 18,
       "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | For",
       "asin": "B001650NNW",
       "price": 30.99,
       "rating": 4.7,
-      "reviews": 50819
-     },
-     {
-      "rank": 18,
-      "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1",
-      "asin": "B000R4H2MI",
-      "price": 17.46,
-      "rating": 4.7,
-      "reviews": 27897
+      "reviews": 50837
      },
      {
       "rank": 19,
@@ -163,15 +163,15 @@
       "asin": "B003P9XG68",
       "price": 4.98,
       "rating": 4.7,
-      "reviews": 10664
+      "reviews": 10675
      },
      {
       "rank": 20,
-      "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
-      "asin": "B0018CLXTG",
-      "price": 14.98,
-      "rating": 4.8,
-      "reviews": 84838
+      "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1",
+      "asin": "B000R4H2MI",
+      "price": 17.46,
+      "rating": 4.7,
+      "reviews": 27902
      }
     ]
    },
@@ -517,15 +517,15 @@
       "asin": "B0FJN3BTPV",
       "price": 29.99,
       "rating": 4.6,
-      "reviews": 155204
+      "reviews": 155981
      },
      {
       "rank": 2,
-      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Denim | 2-in-1 Sip or Swig",
-      "asin": "B0GPSKQN1D",
+      "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Sweet Talk | 2-in-1 Sip or",
+      "asin": "B0HD925Z4R",
       "price": 34.99,
       "rating": 4.6,
-      "reviews": 16626
+      "reviews": 16851
      },
      {
       "rank": 3,
@@ -533,7 +533,7 @@
       "asin": "B01LR5RG08",
       "price": 9.71,
       "rating": 4.8,
-      "reviews": 13762
+      "reviews": 13786
      },
      {
       "rank": 4,
@@ -541,7 +541,7 @@
       "asin": "B0H4WRRP5H",
       "price": 23.99,
       "rating": 4.6,
-      "reviews": 8009
+      "reviews": 8144
      },
      {
       "rank": 5,
@@ -549,7 +549,7 @@
       "asin": "B09FFQN924",
       "price": 39.99,
       "rating": 4.7,
-      "reviews": 4027
+      "reviews": 4048
      },
      {
       "rank": 6,
@@ -557,7 +557,7 @@
       "asin": "B0007ZF4OA",
       "price": 25.6,
       "rating": 4.8,
-      "reviews": 53124
+      "reviews": 53159
      },
      {
       "rank": 7,
@@ -565,7 +565,7 @@
       "asin": "B0FG7WXNP3",
       "price": 16.99,
       "rating": 4.6,
-      "reviews": 5453
+      "reviews": 5495
      },
      {
       "rank": 8,
@@ -573,103 +573,103 @@
       "asin": "B00D7H9LIA",
       "price": 7.48,
       "rating": 4.8,
-      "reviews": 20983
+      "reviews": 21016
      },
      {
       "rank": 9,
-      "title": "AXV Vibration Plate Exercise Machine Fitness Platform Body Vibrating Board | Pow",
-      "asin": "B0GVGVNGT7",
-      "price": 79.99,
-      "rating": 4.5,
-      "reviews": 14466
-     },
-     {
-      "rank": 10,
       "title": "Amazon Basics Extra Thick Exercise Yoga Mat with Carrying Strap",
       "asin": "B01LP0U5X0",
       "price": 19.56,
       "rating": 4.6,
-      "reviews": 71726
+      "reviews": 71769
+     },
+     {
+      "rank": 10,
+      "title": "Gaiam Yoga Block - Supportive Latex-Free Eva Foam - Soft Non-Slip Surface with B",
+      "asin": "B07PP4NQHP",
+      "price": 13.3,
+      "rating": 4.8,
+      "reviews": 30531
      },
      {
       "rank": 11,
-      "title": "Gaiam Yoga Block - Supportive Latex-Free Eva Foam - Soft Non-Slip Surface with B",
-      "asin": "B07PP4NQHP",
-      "price": 12.6,
-      "rating": 4.8,
-      "reviews": 30522
-     },
-     {
-      "rank": 12,
-      "title": "Fitbit Google Air - Screenless Activity Tracker, Obsidian | Fitness, Heart Rate,",
-      "asin": "B0GTMTZF3V",
-      "price": 89.99,
-      "rating": 4.3,
-      "reviews": 3005
-     },
-     {
-      "rank": 13,
       "title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag",
       "asin": "B01AVDVHTI",
       "price": 9.98,
       "rating": 4.5,
-      "reviews": 138093
+      "reviews": 138131
      },
      {
-      "rank": 14,
-      "title": "Niorasen Merino Wool Socks for Men & Women, Thermal Winter Crew Warm Socks | sea",
-      "asin": "B0D6RTSB28",
-      "price": 11.99,
-      "rating": 4.5,
-      "reviews": 4398
-     },
-     {
-      "rank": 15,
+      "rank": 12,
       "title": "LHKNL Headlamp Flashlight, Lumen Bright Head Lamps LED Rechargeable Camping | Ul",
       "asin": "B08D66HCXW",
       "price": 16.98,
       "rating": 4.5,
-      "reviews": 39112
+      "reviews": 39169
      },
      {
-      "rank": 16,
-      "title": "INTEX 22in Queen Dura-Beam Comfort Plush Air Mattress with Built in Pump | 64417",
-      "asin": "B0869HGSVL",
-      "price": 59.99,
+      "rank": 13,
+      "title": "Fitbit Google Air - Screenless Activity Tracker, Obsidian | Fitness, Heart Rate,",
+      "asin": "B0GTMTZF3V",
+      "price": 89.99,
       "rating": 4.3,
-      "reviews": 68448
+      "reviews": 3057
      },
      {
-      "rank": 17,
-      "title": "OurPeace Mini Treadmill for Home Small Walking Pad with Handle Bar Incline | 0.6",
-      "asin": "B0HN1LMBRT",
-      "price": 75.99,
-      "rating": 4.4,
-      "reviews": 90
+      "rank": 14,
+      "title": "AXV Vibration Plate Exercise Machine Fitness Platform Body Vibrating Board | Pow",
+      "asin": "B0GVGVNGT7",
+      "price": 79.99,
+      "rating": 4.5,
+      "reviews": 14517
      },
      {
-      "rank": 18,
+      "rank": 15,
       "title": "Amazon Basics Cast Iron Kettlebell for Strength Training, Textured Wide Handle, ",
       "asin": "B0731DWW5K",
       "price": 35.99,
       "rating": 4.8,
-      "reviews": 28901
+      "reviews": 28919
      },
      {
-      "rank": 19,
+      "rank": 16,
       "title": "TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Mod",
       "asin": "B0C3ZTKRGX",
       "price": 19.99,
       "rating": 4.6,
-      "reviews": 14534
+      "reviews": 14583
+     },
+     {
+      "rank": 17,
+      "title": "CAP Neoprene Dumbbell Pairs & Sets, Non-Slip Grip, Hex Design",
+      "asin": "B0D343X9V2",
+      "price": 11.03,
+      "rating": 4.8,
+      "reviews": 4501
+     },
+     {
+      "rank": 18,
+      "title": "Amazon Basics Rubber Hex Dumbbell Hand Weight",
+      "asin": "B0FGQF8DG7",
+      "price": 32.2,
+      "rating": 4.7,
+      "reviews": 53702
+     },
+     {
+      "rank": 19,
+      "title": "Hand Warmers Rechargeable 2 Pack, Smart Chips Electric Hand Warmers, 20Hrs Long ",
+      "asin": "B0CG65PYBV",
+      "price": 25.99,
+      "rating": 4.6,
+      "reviews": 10175
      },
      {
       "rank": 20,
-      "title": "HotHands Variety Pack - America's Favorite Warmer | Air-Activated, Long-Lasting,",
-      "asin": "B004R1J464",
-      "price": 11.99,
-      "rating": 4.8,
-      "reviews": 12887
+      "title": "TOSY Flying Ring - 36 Multicolor RGB or 12 Single-Color LEDs, Super Bright, Chri",
+      "asin": "B0DDL1FC2J",
+      "price": 13.99,
+      "rating": 4.3,
+      "reviews": 19412
      }
     ]
    }
