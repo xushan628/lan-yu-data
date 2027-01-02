@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01 05:08",
- "generatedDate": "2027-01-01",
+ "generatedAt": "2027-01-02 04:40",
+ "generatedDate": "2027-01-02",
  "douyin": null,
  "amazon": {
-  "date": "2027-01-01",
-  "fetchedAt": "2027-01-01 05:08",
+  "date": "2027-01-02",
+  "fetchedAt": "2027-01-02 04:40",
   "source": "Amazon Best Sellers（公开页面解析）",
   "note": "Actions 是机房 IP，可能被反爬；失败会沿用上次数据。",
   "categories": [
@@ -19,7 +19,7 @@
       "asin": "B00MW8G62E",
       "price": 19.2,
       "rating": 4.4,
-      "reviews": 221307
+      "reviews": 221312
      },
      {
       "rank": 2,
@@ -27,7 +27,7 @@
       "asin": "B0009X29WK",
       "price": 22.99,
       "rating": 4.3,
-      "reviews": 98869
+      "reviews": 98899
      },
      {
       "rank": 3,
@@ -35,7 +35,7 @@
       "asin": "B00JN9IWNG",
       "price": 28.06,
       "rating": 4.7,
-      "reviews": 56357
+      "reviews": 56366
      },
      {
       "rank": 4,
@@ -43,7 +43,7 @@
       "asin": "B000VDR8LA",
       "price": 10.99,
       "rating": 4.6,
-      "reviews": 140235
+      "reviews": 140281
      },
      {
       "rank": 5,
@@ -51,7 +51,7 @@
       "asin": "B0B52D7BBD",
       "price": 10.0,
       "rating": 4.8,
-      "reviews": 14426
+      "reviews": 14444
      },
      {
       "rank": 6,
@@ -59,7 +59,7 @@
       "asin": "B01LNB6SA0",
       "price": 14.94,
       "rating": 4.8,
-      "reviews": 75129
+      "reviews": 75157
      },
      {
       "rank": 7,
@@ -67,7 +67,7 @@
       "asin": "B089LLHMQL",
       "price": 14.39,
       "rating": 4.5,
-      "reviews": 43041
+      "reviews": 43049
      },
      {
       "rank": 8,
@@ -75,7 +75,7 @@
       "asin": "B00BSYR7K8",
       "price": 14.99,
       "rating": 4.8,
-      "reviews": 250526
+      "reviews": 250560
      },
      {
       "rank": 9,
@@ -83,23 +83,23 @@
       "asin": "B07NHL31CC",
       "price": 9.99,
       "rating": 4.7,
-      "reviews": 73836
+      "reviews": 73888
      },
      {
       "rank": 10,
-      "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Fr",
-      "asin": "B09BBL8T4Z",
-      "price": 5.99,
-      "rating": 4.3,
-      "reviews": 92424
-     },
-     {
-      "rank": 11,
       "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
       "asin": "B07C22NTL4",
       "price": 17.7,
       "rating": 4.6,
-      "reviews": 49887
+      "reviews": 49885
+     },
+     {
+      "rank": 11,
+      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chi",
+      "asin": "B09K8YYVWV",
+      "price": 14.97,
+      "rating": 4.7,
+      "reviews": 30223
      },
      {
       "rank": 12,
@@ -107,39 +107,39 @@
       "asin": "B07S2TDDCK",
       "price": 19.96,
       "rating": 4.8,
-      "reviews": 23162
+      "reviews": 23173
      },
      {
       "rank": 13,
-      "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chi",
-      "asin": "B09K8YYVWV",
-      "price": 14.97,
-      "rating": 4.7,
-      "reviews": 30213
+      "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Fr",
+      "asin": "B09BBL8T4Z",
+      "price": 5.99,
+      "rating": 4.3,
+      "reviews": 92477
      },
      {
       "rank": 14,
-      "title": "Amazon Basics Dog Poop Leak Proof Bags with Dispenser and Leash Clip, Unscented,",
-      "asin": "B00NABTC8M",
-      "price": 10.05,
-      "rating": 4.8,
-      "reviews": 249163
-     },
-     {
-      "rank": 15,
       "title": "Purina ONE Lamb and Rice Formula Dry Dog Food for Digestive Support | Dog food w",
       "asin": "B009IOCCD2",
       "price": 48.98,
       "rating": 4.7,
-      "reviews": 24330
+      "reviews": 24337
+     },
+     {
+      "rank": 15,
+      "title": "Amazon Basics Dog Poop Leak Proof Bags with Dispenser and Leash Clip, Unscented,",
+      "asin": "B00NABTC8M",
+      "price": 10.05,
+      "rating": 4.8,
+      "reviews": 249225
      },
      {
       "rank": 16,
-      "title": "PRO PLAN Purina Complete Essentials Chicken & Rice Dry Dog Food, 35 lb Bag | Shr",
-      "asin": "B001QCKS4O",
-      "price": 74.48,
-      "rating": 4.6,
-      "reviews": 16722
+      "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | For",
+      "asin": "B001650NNW",
+      "price": 30.99,
+      "rating": 4.7,
+      "reviews": 50854
      },
      {
       "rank": 17,
@@ -147,15 +147,15 @@
       "asin": "B0018CLXTG",
       "price": 14.98,
       "rating": 4.8,
-      "reviews": 84865
+      "reviews": 84886
      },
      {
       "rank": 18,
-      "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | For",
-      "asin": "B001650NNW",
-      "price": 30.99,
-      "rating": 4.7,
-      "reviews": 50837
+      "title": "PRO PLAN Purina Complete Essentials Chicken & Rice Dry Dog Food, 35 lb Bag | Shr",
+      "asin": "B001QCKS4O",
+      "price": 74.48,
+      "rating": 4.6,
+      "reviews": 16727
      },
      {
       "rank": 19,
@@ -163,15 +163,15 @@
       "asin": "B003P9XG68",
       "price": 4.98,
       "rating": 4.7,
-      "reviews": 10675
+      "reviews": 10679
      },
      {
       "rank": 20,
-      "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1",
-      "asin": "B000R4H2MI",
-      "price": 17.46,
-      "rating": 4.7,
-      "reviews": 27902
+      "title": "Pedigree Dentastix Large Breed Dental Dog Treats, Fresh, 36 Count | Triple Actio",
+      "asin": "B07NJLMDNQ",
+      "price": 14.98,
+      "rating": 4.8,
+      "reviews": 22502
      }
     ]
    },
